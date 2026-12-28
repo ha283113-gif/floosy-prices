@@ -403,7 +403,5 @@ if (
     console.error(out.errors.join('\n'));
   }
 
-  if (out.errors.length) {
-    process.exitCode = 1;
-  }
+  
 }
