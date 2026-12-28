@@ -1,10 +1,15 @@
 
 /*
-  تحديث أسعار الأسهم المصرية وصناديق الاستثمار.
-  المصادر:
-  - الأسهم: TradingView
-  - الصناديق: FoudaLens
-*/
+ * تحديث أسعار الأسهم المصرية وصناديق الاستثمار.
+ * المصادر:
+ * - الأسهم: TradingView
+ * - الصناديق: FoudaLens
+ *
+ * التشغيل:
+ * node update.mjs stocks
+ * node update.mjs funds
+ * node update.mjs (لتحديث الاثنين)
+ */
 
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -75,10 +80,7 @@ export function parseFundDirectory(html) {
       );
 
       if (!found.has(slug)) {
-        found.set(
-          slug,
-          name || slug
-        );
+        found.set(slug, name || slug);
       }
     } catch {
       continue;
@@ -93,16 +95,12 @@ export function parseFund(html) {
   const text = cleanHtml(html);
 
   const patterns = [
-    // السعر ثم العملة ثم Unit price NAV ثم التاريخ
     /([\d,]+(?:\.\d+)?)\s*(EGP|USD|EUR)\s*[\s\S]{0,300}?Unit\s*price\s*\(NAV\)\s*[,·-]?\s*(\d{4}-\d{2}-\d{2})/i,
 
-    // Unit price NAV ثم التاريخ ثم السعر والعملة
     /Unit\s*price\s*\(NAV\)\s*[,·-]?\s*(\d{4}-\d{2}-\d{2})[\s\S]{0,300}?([\d,]+(?:\.\d+)?)\s*(EGP|USD|EUR)/i,
 
-    // أحدث سعر منشور
     /latest published unit price is\s*([\d,]+(?:\.\d+)?)\s*(EGP|USD|EUR)\s*as of\s*(\d{4}-\d{2}-\d{2})/i,
 
-    // أحدث سعر منشور مع اسم الصندوق
     /latest published unit price of[\s\S]{1,200}?\bis\s*([\d,]+(?:\.\d+)?)\s*(EGP|USD|EUR)\s*as of\s*(\d{4}-\d{2}-\d{2})/i
   ];
 
@@ -192,15 +190,28 @@ async function runConcurrent(items, limit, task) {
 }
 
 // التحديث الرئيسي
-export async function update(dir = new URL('.', import.meta.url)) {
+export async function update(
+  dir = new URL('.', import.meta.url),
+  mode = 'all'
+) {
+  if (!['all', 'stocks', 'funds'].includes(mode)) {
+    throw new Error(
+      'نوع التحديث غير صحيح. استخدم stocks أو funds أو all.'
+    );
+  }
+
   let manualFunds = {};
 
-  try {
-    manualFunds = JSON.parse(
-      await readFile(new URL('funds.json', dir), 'utf8')
-    );
-  } catch {
-    console.log('funds.json غير موجود، سيتم الاعتماد على القائمة التلقائية.');
+  if (mode === 'all' || mode === 'funds') {
+    try {
+      manualFunds = JSON.parse(
+        await readFile(new URL('funds.json', dir), 'utf8')
+      );
+    } catch {
+      console.log(
+        'funds.json غير موجود، سيتم الاعتماد على القائمة التلقائية.'
+      );
+    }
   }
 
   let old = {};
@@ -223,137 +234,140 @@ export async function update(dir = new URL('.', import.meta.url)) {
   };
 
   // ==================================
-  // تحديث الأسهم - نفس المصدر والكود
+  // تحديث الأسهم فقط عند طلب ذلك
   // ==================================
 
-  try {
-    const r = await get(
-      'https://scanner.tradingview.com/egypt/scan',
-      {
-        method: 'POST',
-        headers: {
-          'content-type': 'application/json'
-        },
-        body: JSON.stringify({
-          columns: ['name', 'close'],
-          range: [0, 1000]
-        })
+  if (mode === 'all' || mode === 'stocks') {
+    try {
+      const r = await get(
+        'https://scanner.tradingview.com/egypt/scan',
+        {
+          method: 'POST',
+          headers: {
+            'content-type': 'application/json'
+          },
+          body: JSON.stringify({
+            columns: ['name', 'close'],
+            range: [0, 1000]
+          })
+        }
+      );
+
+      const list = parseStocks(await r.json());
+
+      if (Object.keys(list).length < 50) {
+        throw new Error('عدد الأسهم قليل بشكل غير طبيعي');
       }
-    );
 
-    const list = parseStocks(await r.json());
+      for (const [symbol, price] of Object.entries(list)) {
+        out.stocks[symbol] = {
+          price,
+          date: today
+        };
+      }
 
-    if (Object.keys(list).length < 50) {
-      throw new Error('عدد الأسهم قليل بشكل غير طبيعي');
+      console.log(
+        `Stocks updated: ${Object.keys(list).length}`
+      );
+    } catch (e) {
+      out.errors.push('stocks: ' + e.message);
     }
-
-    for (const [symbol, price] of Object.entries(list)) {
-      out.stocks[symbol] = {
-        price,
-        date: today
-      };
-    }
-
-    console.log(
-      `Stocks updated: ${Object.keys(list).length}`
-    );
-  } catch (e) {
-    out.errors.push('stocks: ' + e.message);
   }
 
   // ==================================
-  // اكتشاف الصناديق تلقائيًا
+  // تحديث الصناديق فقط عند طلب ذلك
   // ==================================
 
-  let discoveredFunds = {};
+  if (mode === 'all' || mode === 'funds') {
+    let discoveredFunds = {};
 
-  try {
-    const response = await get(
-      'https://foudalens.com/en/funds'
-    );
+    try {
+      const response = await get(
+        'https://foudalens.com/en/funds'
+      );
 
-    const html = await response.text();
+      const html = await response.text();
 
-    discoveredFunds = parseFundDirectory(html);
+      discoveredFunds = parseFundDirectory(html);
 
-    // حماية من قراءة قائمة ناقصة أو صفحة غير صحيحة
-    if (Object.keys(discoveredFunds).length < 50) {
-      throw new Error(
-        `عدد الصناديق المكتشفة قليل: ${Object.keys(discoveredFunds).length}`
+      if (Object.keys(discoveredFunds).length < 50) {
+        throw new Error(
+          `عدد الصناديق المكتشفة قليل: ${Object.keys(discoveredFunds).length}`
+        );
+      }
+
+      console.log(
+        `Discovered funds: ${Object.keys(discoveredFunds).length}`
+      );
+    } catch (e) {
+      out.errors.push('fund discovery: ' + e.message);
+
+      console.log(
+        'سيتم استخدام قائمة الصناديق اليدوية كبديل.'
+      );
+
+      discoveredFunds = Object.fromEntries(
+        Object.entries(manualFunds).map(
+          ([name, slug]) => [slug, name]
+        )
       );
     }
 
-    console.log(
-      `Discovered funds: ${Object.keys(discoveredFunds).length}`
-    );
-  } catch (e) {
-    out.errors.push('fund discovery: ' + e.message);
+    const oldNamesBySlug = {};
 
-    console.log(
-      'سيتم استخدام قائمة الصناديق اليدوية كبديل.'
-    );
+    for (const [name, slug] of Object.entries(manualFunds)) {
+      oldNamesBySlug[slug] = name;
+    }
 
-    discoveredFunds = Object.fromEntries(
-      Object.entries(manualFunds).map(
-        ([name, slug]) => [slug, name]
-      )
-    );
-  }
+    const fundEntries = Object.entries(discoveredFunds);
 
-  // أسماء الصناديق المعروفة مسبقًا حسب الرابط
-  const oldNamesBySlug = {};
+    let successfulFunds = 0;
 
-  for (const [name, slug] of Object.entries(manualFunds)) {
-    oldNamesBySlug[slug] = name;
-  }
+    await runConcurrent(
+      fundEntries,
+      8,
+      async ([slug, discoveredName]) => {
+        try {
+          const response = await get(
+            `https://foudalens.com/en/fund/${encodeURIComponent(slug)}`
+          );
 
-  const fundEntries = Object.entries(discoveredFunds);
+          const html = await response.text();
+          const found = parseFund(html);
 
-  // ==================================
-  // تحديث أسعار جميع الصناديق
-  // ==================================
+          if (!found) {
+            throw new Error(
+              'لم أتمكن من استخراج السعر والتاريخ'
+            );
+          }
 
-  let successfulFunds = 0;
+          let name = oldNamesBySlug[slug] || discoveredName;
 
-  await runConcurrent(
-    fundEntries,
-    8,
-    async ([slug, discoveredName]) => {
-      try {
-        const response = await get(
-          `https://foudalens.com/en/fund/${encodeURIComponent(slug)}`
-        );
+          if (
+            out.funds[name] &&
+            !oldNamesBySlug[slug]
+          ) {
+            name = `${name} (${slug})`;
+          }
 
-        const html = await response.text();
-        const found = parseFund(html);
+          out.funds[name] = found;
+          successfulFunds++;
 
-        if (!found) {
-          throw new Error(
-            'لم أتمكن من استخراج السعر والتاريخ'
+          console.log(
+            `Fund updated: ${name} = ${found.price} ${found.currency} (${found.date})`
+          );
+        } catch (e) {
+          out.errors.push(
+            `${discoveredName} (${slug}): ${e.message}`
           );
         }
-
-        let name = oldNamesBySlug[slug] || discoveredName;
-
-        // معالجة تكرار أسماء الصناديق
-        if (
-          out.funds[name] &&
-          !oldNamesBySlug[slug]
-        ) {
-          name = `${name} (${slug})`;
-        }
-
-        out.funds[name] = found;
-        successfulFunds++;
-
-        console.log(
-          `Fund updated: ${name} = ${found.price} ${found.currency} (${found.date})`
-        );
-      } catch (e) {
-        out.errors.push(`${discoveredName} (${slug}): ${e.message}`);
       }
-    }
-  );
+    );
+
+    console.log(
+      `Funds updated: ${successfulFunds}/${fundEntries.length}`
+    );
+  }
 
   // ==================================
   // حفظ النتائج
@@ -365,7 +379,7 @@ export async function update(dir = new URL('.', import.meta.url)) {
   );
 
   console.log(
-    `Finished: stocks=${Object.keys(out.stocks).length}, funds=${successfulFunds}/${fundEntries.length}, errors=${out.errors.length}`
+    `Finished: mode=${mode}, stocks=${Object.keys(out.stocks).length}, funds=${Object.keys(out.funds).length}, errors=${out.errors.length}`
   );
 
   return out;
@@ -378,9 +392,18 @@ if (
     process.argv[1].replace(/\\/g, '/').split('/').pop()
   )
 ) {
-  const out = await update();
+  const mode = process.argv[2] || 'all';
+
+  const out = await update(
+    new URL('.', import.meta.url),
+    mode
+  );
 
   if (out.errors.length) {
     console.error(out.errors.join('\n'));
+  }
+
+  if (out.errors.length) {
+    process.exitCode = 1;
   }
 }
