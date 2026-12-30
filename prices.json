@@ -1204,8 +1204,8 @@
    "date": "2026-12-27"
   },
   "4th Fund": {
-   "price": 305.33,
-   "date": "2026-12-29",
+   "price": 305.48,
+   "date": "2026-12-30",
    "currency": "EGP"
   },
   "NCS": {
@@ -1396,7 +1396,390 @@
    "price": 36.76,
    "date": "2026-12-27",
    "currency": "EGP"
+  },
+  "Horas Money Market Fund (horas)": {
+   "price": 22.25,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Juman Money Market Fund - AAIB (juman-aaib)": {
+   "price": 847.09,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Wethaq Money Market Fund (wethaq)": {
+   "price": 24.98,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "CA Cash Fund (credit-agricole-money-market)": {
+   "price": 1201.69,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Al-Ahly Tamayoz Money Market Fund (al-ahly-tamayoz)": {
+   "price": 17.38,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "Zaldi Star Money Market Fund (zaldi-star)": {
+   "price": 1.13,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "QNB Themar (themar-qnb-2)": {
+   "price": 1035.71,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Allianz Money Market Fund (allianz)": {
+   "price": 21.99,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Makaseb Money Market Fund - GIG Egypt Takaful Shariah (makaseb-gig)": {
+   "price": 21.87,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Bank NXT Money Market Fund (nxt-money-market)": {
+   "price": 28.29,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Tharwa Money Market Fund - Kuwait Finance House Bank (tharwa-kfh)": {
+   "price": 666.95,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Al Hasad Daily Fund - Agricultural Bank of Egypt (al-hasad-abe)": {
+   "price": 77.98,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Banque du Caire Second Fund - Cairo Daily (cairo-daily-bdc)": {
+   "price": 78.88,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "Sarwa Life Insurance Money Market Fund (sarwa-life-insurance)": {
+   "price": 2.53,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Rakhaa Money Market Fund - The United Bank (rakhaa-ub)": {
+   "price": 157.78,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Siula Money Market Fund - NI Capital (siula-ni)": {
+   "price": 26.11,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "El Fanar Money Market Fund (el-fanar)": {
+   "price": 186.65,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "MID BANK Second Mutual fund (Money Market) (midbank-second)": {
+   "price": 1092.85,
+   "date": "2026-12-27",
+   "currency": "EGP"
+  },
+  "Al Barakat Fund - Al Baraka Bank Egypt (al-barakat-albaraka)": {
+   "price": 278.06,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "Mawared Money Market Fund – HD BANK (mawared-hdb)": {
+   "price": 75.97,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Yomaty Money Market Fund - Arab Bank (yomaty-arab-bank)": {
+   "price": 78.51,
+   "date": "2026-12-27",
+   "currency": "EGP"
+  },
+  "Diamond Money Market Fund (diamond)": {
+   "price": 227.71,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Misr Life Insurance Money Market Fund (misr-life-insurance)": {
+   "price": 24.59,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "HSBC Money Market Fund Kol Youm (hsbc-kol-youm)": {
+   "price": 826.25,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "GIG Egypt Takaful Shariah Money Market Fund Makaseb 1 (makaseb-gig-1)": {
+   "price": 21.9,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Export Development Bank of Egypt 2 Money Market Fund (ebe-money-market)": {
+   "price": 1009.78,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "ABC Bank Egypt Money Market Fund (abc-money-market)": {
+   "price": 782.41,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "CIB Osoul (osoul-cib)": {
+   "price": 1173.95,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "ABK Egypt Money Market Fund (abk-money-market)": {
+   "price": 77.44,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "Ishraq Money Market Fund - NBK (ishraq-nbk)": {
+   "price": 74.36,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Alex Bank Cash (alexbank-2)": {
+   "price": 106.88,
+   "date": "2026-12-29",
+   "currency": "EGP"
+  },
+  "Aman Money Market Fund": {
+   "price": 1.97,
+   "date": "2026-12-28",
+   "currency": "EGP"
+  },
+  "Aman Money Market Fund (aman)": {
+   "price": 1.97,
+   "date": "2026-12-28",
+   "currency": "EGP"
+  },
+  "ADCB Zayed Kol Youm (adcb-zayed-kol-youm)": {
+   "price": 106.06,
+   "date": "2026-10-29",
+   "currency": "EGP"
+  },
+  "Azimut Halan": {
+   "price": 1.92,
+   "date": "2026-12-31",
+   "currency": "EGP"
+  },
+  "Azimut ValU Cash": {
+   "price": 1.89,
+   "date": "2026-12-30",
+   "currency": "EGP"
+  },
+  "Arope Money Market Fund": {
+   "price": 481.49,
+   "date": "2026-12-26",
+   "currency": "EGP"
+  },
+  "Banque Misr Day by Day Fund (USD)": {
+   "price": 14.98,
+   "date": "2026-12-30",
+   "currency": "USD"
+  },
+  "Rawajj Money Market Fund - Aspire Capital": {
+   "price": 116.41,
+   "date": "2026-12-30",
+   "currency": "EGP"
   }
  },
- "errors": []
+ "errors": [
+  "Attijariwafa Bank Money Market Fund Raseedy El Youm (raseedy-el-youm): 429 https://foudalens.com/en/fund/raseedy-el-youm",
+  "Azimut Nasser Islamic Money Market Fund (azimut-nasser): 429 https://foudalens.com/en/fund/azimut-nasser",
+  "Azimut Wilzy Fund (azimut-wilzy): 429 https://foudalens.com/en/fund/azimut-wilzy",
+  "Banque Misr Day by Day Fund Daily Cumulative Return (banque-misr-day-by-day): 429 https://foudalens.com/en/fund/banque-misr-day-by-day",
+  "Banque Misr Mutual Fund in Euro (day by day Euro) (banque-misr-day-by-day-eur): 429 https://foudalens.com/en/fund/banque-misr-day-by-day-eur",
+  "Basata Money Market Fund (basata): 429 https://foudalens.com/en/fund/basata",
+  "Beltone Yawmy Shariah Fund (beltone-yawmy-shariah-fund): 429 https://foudalens.com/en/fund/beltone-yawmy-shariah-fund",
+  "Delta Life Assurance Fund (delta-life-assurance): 429 https://foudalens.com/en/fund/delta-life-assurance",
+  "EFG Hermes Money Market Fund (efg-money-market): 429 https://foudalens.com/en/fund/efg-money-market",
+  "El Naharda ADIB Egypt shariah compliant money market fund (el-naharda-adib): 429 https://foudalens.com/en/fund/el-naharda-adib",
+  "FAB Misr Al Awal Liquidity Fund (al-awal-fab): 429 https://foudalens.com/en/fund/al-awal-fab",
+  "Fawry Money Market Fund (Fawry Youmy) (fawry-youmy): 429 https://foudalens.com/en/fund/fawry-youmy",
+  "GIG Insurance Money Market Fund (gig-money-market): 429 https://foudalens.com/en/fund/gig-money-market",
+  "Iskan Money Market Fund (iskan): 429 https://foudalens.com/en/fund/iskan",
+  "Mazaya Money Market Fund - Bank ABC (mazaya-abc): 429 https://foudalens.com/en/fund/mazaya-abc",
+  "Mazid Money Market Fund - Emirates NBD (mazid-enbd): 429 https://foudalens.com/en/fund/mazid-enbd",
+  "Menthum Money Market Fund (menthum): 429 https://foudalens.com/en/fund/menthum",
+  "Misr Insurance Fund Hesn El Aman (hesn-el-aman): 429 https://foudalens.com/en/fund/hesn-el-aman",
+  "Misr Takaful Money Market Fund - Sharia Compliant (misr-takaful): 429 https://foudalens.com/en/fund/misr-takaful",
+  "Misr Daily Fund - CIAM (misr-ciam): 429 https://foudalens.com/en/fund/misr-ciam",
+  "PFI Cashi Money Market Fund (pfi-cashi): 429 https://foudalens.com/en/fund/pfi-cashi",
+  "Modkharaty Money Market Fund - FAB MISR (modkharaty-fab): 429 https://foudalens.com/en/fund/modkharaty-fab",
+  "Societe Arabe Internationale De Banque Money Market Fund Youmy (youmy-saib): 429 https://foudalens.com/en/fund/youmy-saib",
+  "Tharaa Money Market Fund (tharaa): 429 https://foudalens.com/en/fund/tharaa",
+  "Zayed Kol Youm Money Market Fund - ADCB (zayed-kol-youm-money-market-fund-adcb): 429 https://foudalens.com/en/fund/zayed-kol-youm-money-market-fund-adcb",
+  "Sarwaty Money Market Fund (sarwaty): 429 https://foudalens.com/en/fund/sarwaty",
+  "Odin 4 Money Market Fund (odin-4): 429 https://foudalens.com/en/fund/odin-4",
+  "Thndr Clouds Savings (thndr-savings-clouds): 429 https://foudalens.com/en/fund/thndr-savings-clouds",
+  "Acumen Iqtinas Equities Fixed Income Fund (acumen-iqtinas-equities-fixed-income-fund): 429 https://foudalens.com/en/fund/acumen-iqtinas-equities-fixed-income-fund",
+  "Suez Canal Bank Money Market Fund - Al Suez Al youmi (al-suez-al-youmi): 429 https://foudalens.com/en/fund/al-suez-al-youmi",
+  "Azimut 2029 USD (azimut-target-2029-usd): 429 https://foudalens.com/en/fund/azimut-target-2029-usd",
+  "Azimut 2030 USD (azimut-istihqaq-2030-usd): 429 https://foudalens.com/en/fund/azimut-istihqaq-2030-usd",
+  "Afaaq Fixed Income Fund (afaaq): 429 https://foudalens.com/en/fund/afaaq",
+  "Al Masry Fund - Egyptian Arab Land Bank (al-masry-fund-egyptian-arab-land-bank): 429 https://foudalens.com/en/fund/al-masry-fund-egyptian-arab-land-bank",
+  "Azimut 2027 USD (azimut-target-2027-usd): 429 https://foudalens.com/en/fund/azimut-target-2027-usd",
+  "Alex Bank Fixed (alexbank-fixed-income): 429 https://foudalens.com/en/fund/alexbank-fixed-income",
+  "Azimut 2033 USD (azimut-target-2033-usd): 429 https://foudalens.com/en/fund/azimut-target-2033-usd",
+  "Azimut Fixed Income Fund - Edkhar AZ (azimut-edkhar): 429 https://foudalens.com/en/fund/azimut-edkhar",
+  "Bareeq Fixed Income Fund (bareeq): 429 https://foudalens.com/en/fund/bareeq",
+  "Beltone B-Secure Fixed Income Fund (beltone-b-secure): 429 https://foudalens.com/en/fund/beltone-b-secure",
+  "Beltone B-Yawmy Fund (beltone-b-yawmy): 429 https://foudalens.com/en/fund/beltone-b-yawmy",
+  "Beltone Fixed Income USD Fund (beltone-usd): 429 https://foudalens.com/en/fund/beltone-usd",
+  "Beltone B-Cobonat Fund (beltone-b-cobonat): 429 https://foudalens.com/en/fund/beltone-b-cobonat",
+  "Bond$ Fixed Income Fund (USD) (bond-usd): 429 https://foudalens.com/en/fund/bond-usd",
+  "CI Misr Al Yomy USD (ciam-misr-al-yomy-usd): 429 https://foudalens.com/en/fund/ciam-misr-al-yomy-usd",
+  "Cash Mubasher (cash-mubasher): 429 https://foudalens.com/en/fund/cash-mubasher",
+  "CI Kol Shahr (ci-fixed-income): 429 https://foudalens.com/en/fund/ci-fixed-income",
+  "Gozoor Fixed Income Fund - AAIB (gozoor-aaib): 429 https://foudalens.com/en/fund/gozoor-aaib",
+  "EFG Hermes Fixed Income Fund (USD) (efg-usd): 429 https://foudalens.com/en/fund/efg-usd",
+  "El Thabet Fixed Income Fund - Banque du Caire (el-thabet-bdc): 429 https://foudalens.com/en/fund/el-thabet-bdc",
+  "Maksab OZ Euro Fund (maksab-oz-euro): 429 https://foudalens.com/en/fund/maksab-oz-euro",
+  "Maksab OZ USD - Fixed Income Fund (maksab-oz-usd): 429 https://foudalens.com/en/fund/maksab-oz-usd",
+  "Granite Fixed Income Fund EGP (granite-egp): 429 https://foudalens.com/en/fund/granite-egp",
+  "Granite USD Fixed Income Fund (granite-usd): 429 https://foudalens.com/en/fund/granite-usd",
+  "Istsmar w Aman Fixed Income Fund (istsmar-w-aman): 429 https://foudalens.com/en/fund/istsmar-w-aman",
+  "El Rabeh Fund - SAIB (el-rabeh-fund-saib): 429 https://foudalens.com/en/fund/el-rabeh-fund-saib",
+  "Menthum USD Fixed Income Fund (menthum-usd): 429 https://foudalens.com/en/fund/menthum-usd",
+  "NBE El Waed (nbe-9-el-waed): 429 https://foudalens.com/en/fund/nbe-9-el-waed",
+  "Mubasher Fixed Income Fund USD (mubasher-usd): 429 https://foudalens.com/en/fund/mubasher-usd",
+  "NI Capital 15/30 Fixed Income Fund (ni-15-30): 429 https://foudalens.com/en/fund/ni-15-30",
+  "Manasek Islamic Fund - Al Baraka Capital (manasek-albaraka): 429 https://foudalens.com/en/fund/manasek-albaraka",
+  "Target First Fixed Income Fund (target-first): 429 https://foudalens.com/en/fund/target-first",
+  "Maashy (azimut-maashy): 429 https://foudalens.com/en/fund/azimut-maashy",
+  "Societe Arabe International De Banque Mutual Fund 3 Al Rabeh (al-rabeh-saib): 429 https://foudalens.com/en/fund/al-rabeh-saib",
+  "Stream Fixed Income Fund - Cairo Capital (stream-cairo-capital): 429 https://foudalens.com/en/fund/stream-cairo-capital",
+  "ABK Egypt Equity Fund (abk-equity): 429 https://foudalens.com/en/fund/abk-equity",
+  "Thabat Fund CIB (thabat-cib): 429 https://foudalens.com/en/fund/thabat-cib",
+  "Target Second Fixed Income Fund USD (target-second-usd): 429 https://foudalens.com/en/fund/target-second-usd",
+  "Zaldi Sakr Fixed Income Fund (zaldi-sakr): 429 https://foudalens.com/en/fund/zaldi-sakr",
+  "Al Hayah NBK Islamic Fund (al-hayah-nbk): 429 https://foudalens.com/en/fund/al-hayah-nbk",
+  "Zaldi Fixed Income Fund Zaldi Sakr (zaldi-fixed-income-fund-zaldi-sakr): 429 https://foudalens.com/en/fund/zaldi-fixed-income-fund-zaldi-sakr",
+  "ABC Bank Equity Fund 1 (abc-equity): 429 https://foudalens.com/en/fund/abc-equity",
+  "Al Wefak Shariah Compliant Investment Fund (al-wefak): 429 https://foudalens.com/en/fund/al-wefak",
+  "Al Khabeer Fund - Export Development Bank of Egypt (al-khabeer-ebe): 429 https://foudalens.com/en/fund/al-khabeer-ebe",
+  "Al Ajial Fund - Suez Canal Bank (al-ajial-scb): 429 https://foudalens.com/en/fund/al-ajial-scb",
+  "Alpha Shariaa Compliant Equity Fund - KFH Bank (alpha-kfh): 429 https://foudalens.com/en/fund/alpha-kfh",
+  "Acumen Iqtinas Fund (acumen-iqtinas-fund): 429 https://foudalens.com/en/fund/acumen-iqtinas-fund",
+  "Al Tameer Fund - Housing and Development Bank (al-tameer-hdb): 429 https://foudalens.com/en/fund/al-tameer-hdb",
+  "Al Raeed Fund (Pioneers Fund 1) (al-raeed-pioneers): 429 https://foudalens.com/en/fund/al-raeed-pioneers",
+  "Aman Fund - Faisal & CIB shariah compliant Fund (aman-faisal-cib): 429 https://foudalens.com/en/fund/aman-faisal-cib",
+  "Banque Misr Second Fund (banque-misr-2): 429 https://foudalens.com/en/fund/banque-misr-2",
+  "Alex Bank 1 (alexbank-1): 429 https://foudalens.com/en/fund/alexbank-1",
+  "Azimut Equity Opportunities (azimut-az-fors): 429 https://foudalens.com/en/fund/azimut-az-fors",
+  "Azimut Low Vol (azimut-az-lv): 429 https://foudalens.com/en/fund/azimut-az-lv",
+  "Beltone B-Alpha (beltone-b-alpha): 429 https://foudalens.com/en/fund/beltone-b-alpha",
+  "Banque Misr Fourth Fund EL Hessn fund - Sharia Compliant (el-hessn-banque-misr): 429 https://foudalens.com/en/fund/el-hessn-banque-misr",
+  "Azimut Sharia Equity (azimut-az-opportunities-shariah): 429 https://foudalens.com/en/fund/azimut-az-opportunities-shariah",
+  "Beltone Consumer Sectorial Fund (beltone-consumer): 429 https://foudalens.com/en/fund/beltone-consumer",
+  "Beltone Real Estate (beltone-real-estate): 429 https://foudalens.com/en/fund/beltone-real-estate",
+  "BDC First Fund (Equity Fund) (bdc-1): 429 https://foudalens.com/en/fund/bdc-1",
+  "CA Fund 1 (credit-agricole-1): 429 https://foudalens.com/en/fund/credit-agricole-1",
+  "Banque Misr Third Mutual Fund (banque-misr-3): 429 https://foudalens.com/en/fund/banque-misr-3",
+  "Beltone Financial (beltone-financial): 429 https://foudalens.com/en/fund/beltone-financial",
+  "Beltone Torohat Fund (beltone-torohat-fund): 429 https://foudalens.com/en/fund/beltone-torohat-fund",
+  "CA Fund 2 (credit-agricole-2): 429 https://foudalens.com/en/fund/credit-agricole-2",
+  "CI 20HD Fund (ci-20hd): 429 https://foudalens.com/en/fund/ci-20hd",
+  "Beltone Industrial (beltone-industrial): 429 https://foudalens.com/en/fund/beltone-industrial",
+  "CI Green ESG (ciam-misr-green-esg): 429 https://foudalens.com/en/fund/ciam-misr-green-esg",
+  "CI IPO Fund (ci-ipo): 429 https://foudalens.com/en/fund/ci-ipo",
+  "Cairo Capital Momentum Cumulative Fund (cairo-capital-momentum): 429 https://foudalens.com/en/fund/cairo-capital-momentum",
+  "CI Consumer (ci-consumer): 429 https://foudalens.com/en/fund/ci-consumer",
+  "CI Export (ci-exporters): 429 https://foudalens.com/en/fund/ci-exporters",
+  "CI Finance & Payments (ci-fintech): 429 https://foudalens.com/en/fund/ci-fintech",
+  "Cairo Capital Equity Fund Issuance 1 EGX30 Capped (cairo-capital-equity-fund-issuance-1-egx30-capped): 429 https://foudalens.com/en/fund/cairo-capital-equity-fund-issuance-1-egx30-capped",
+  "CI Telecom & IT Sectoral Fund (ci-telecom-it): 429 https://foudalens.com/en/fund/ci-telecom-it",
+  "CI Misr Equity (misr-equity): 429 https://foudalens.com/en/fund/misr-equity",
+  "CI Real Estate Sectoral Fund (CRE) (ci-real-estate): 429 https://foudalens.com/en/fund/ci-real-estate",
+  "CI The Quant Fund (ci-quant): 429 https://foudalens.com/en/fund/ci-quant",
+  "EFG Hermes Equity Fund - Issuance 1 (efg-equity): 429 https://foudalens.com/en/fund/efg-equity",
+  "EFG Hermes Equity IPO Fund (efg-hermes-equity-ipo-fund): 429 https://foudalens.com/en/fund/efg-hermes-equity-ipo-fund",
+  "EFG Hermes Islamic Equity Fund (efg-islamic-equity): 429 https://foudalens.com/en/fund/efg-islamic-equity",
+  "Egyptian Gulf Bank Mutual Fund (egb-mutual): 429 https://foudalens.com/en/fund/egb-mutual",
+  "Helal Fund - Bank NXT (Sharia Compliant) (helal-nxt): 429 https://foudalens.com/en/fund/helal-nxt",
+  "Gosour Equity Fund (gosour-equity): 429 https://foudalens.com/en/fund/gosour-equity",
+  "Kenz EGX33 Shariah Fund (kenz-egx33): 429 https://foudalens.com/en/fund/kenz-egx33",
+  "MID BANK First Mutual Fund (midbank-first): 429 https://foudalens.com/en/fund/midbank-first",
+  "GIG Insurance Egypt Equity Fund (gig-insurance-equity): 429 https://foudalens.com/en/fund/gig-insurance-equity",
+  "Faisal Islamic Bank of Egypt Fund (faisal-islamic-2): 429 https://foudalens.com/en/fund/faisal-islamic-2",
+  "Misr Al Mostakbal Fund (misr-al-mostakbal): 429 https://foudalens.com/en/fund/misr-al-mostakbal",
+  "Istithmar Fund - Commercial International Bank (CIB) (istithmar-cib): 429 https://foudalens.com/en/fund/istithmar-cib",
+  "Mubasher Equity (mubasher-equity): 429 https://foudalens.com/en/fund/mubasher-equity",
+  "Kenz EGX70 EWI Fund (kenz-egx70-ewi): 429 https://foudalens.com/en/fund/kenz-egx70-ewi",
+  "Kenz Foras Equity Fund (kenz-foras-equity): 429 https://foudalens.com/en/fund/kenz-foras-equity",
+  "Kenz EGX35 LV Fund (kenz-egx35-lv): 429 https://foudalens.com/en/fund/kenz-egx35-lv",
+  "NBE Bashayer (bashayer): 429 https://foudalens.com/en/fund/bashayer",
+  "Naeem Misr Sharia Equity Fund (naeem-misr-equity): 429 https://foudalens.com/en/fund/naeem-misr-equity",
+  "Odin Equity Fund Trend (odin-equity-trend): 429 https://foudalens.com/en/fund/odin-equity-trend",
+  "Namaa Equity Fund - NBK EGYPT (namaa-nbk): 429 https://foudalens.com/en/fund/namaa-nbk",
+  "National Bank of Egypt Fund 3 - Equity (nbe-3): 429 https://foudalens.com/en/fund/nbe-3",
+  "NBE Fund 5 (nbe-5): 429 https://foudalens.com/en/fund/nbe-5",
+  "NBE Second Mutual Fund 2 (nbe-2): 429 https://foudalens.com/en/fund/nbe-2",
+  "NI Sahmy 70 (sahmy-70-ni): 429 https://foudalens.com/en/fund/sahmy-70-ni",
+  "Ruya Equity Fund - Sigma Capital (ruya-sigma): 429 https://foudalens.com/en/fund/ruya-sigma",
+  "Sahmy Fund - NI Capital (sahmy-ni): 429 https://foudalens.com/en/fund/sahmy-ni",
+  "Pharos Fund 1 (pharos-1): 429 https://foudalens.com/en/fund/pharos-1",
+  "Sanabel Islamic Fund - ADIB Egypt & SAIB (sanabel): 429 https://foudalens.com/en/fund/sanabel",
+  "Prime Holding 1st Equity Fund (Prime Nmw) (prime-1st-equity): 429 https://foudalens.com/en/fund/prime-1st-equity",
+  "Tadawol QNB Equity Fund (tadawol-qnb): 429 https://foudalens.com/en/fund/tadawol-qnb",
+  "Waffrah Plus Fund - Aspire Capital (waffrah-plus-aspire): 429 https://foudalens.com/en/fund/waffrah-plus-aspire",
+  "Beltone B-70 Fund (B70) (beltone-b70): 429 https://foudalens.com/en/fund/beltone-b70",
+  "SAIB Bank Fund 2 (saib-2): 429 https://foudalens.com/en/fund/saib-2",
+  "Shield Equity Fund - Arab African International Bank (shield-equity-aaib): 429 https://foudalens.com/en/fund/shield-equity-aaib",
+  "Beltone Wafra Sharia (beltone-wafra-egx33): 429 https://foudalens.com/en/fund/beltone-wafra-egx33",
+  "CI Sharia Index (ciam-islamic-egx33): 429 https://foudalens.com/en/fund/ciam-islamic-egx33",
+  "Beltone EGX100 (beltone-meya-meya): 429 https://foudalens.com/en/fund/beltone-meya-meya",
+  "Beltone B35 Fund - EGX35 LV (beltone-b35): 429 https://foudalens.com/en/fund/beltone-b35",
+  "Zaldi El Masry Fund (zaldi-el-masry): 429 https://foudalens.com/en/fund/zaldi-el-masry",
+  "Thndr T70 Fund (thndr-t70): 429 https://foudalens.com/en/fund/thndr-t70",
+  "Suez Canal Bank Fund 1 (scb-1): 429 https://foudalens.com/en/fund/scb-1",
+  "Akary - Halan AZ Real Estate Fund (akary-halan-az-real-estate-fund): 429 https://foudalens.com/en/fund/akary-halan-az-real-estate-fund",
+  "Al Baraka Bank Egypt fund Al Baraka Certificate (albaraka-certificate): 429 https://foudalens.com/en/fund/albaraka-certificate",
+  "Al Baraka Bank shariah compliant balanced Fund - Al Motawzeen (al-motawazen-albaraka): 429 https://foudalens.com/en/fund/al-motawazen-albaraka",
+  "Ataa Charitable Investment Fund (ataa-charitable): 429 https://foudalens.com/en/fund/ataa-charitable",
+  "Menthum Grow Fund (menthum-grow): 429 https://foudalens.com/en/fund/menthum-grow",
+  "CIB Takamol (takamol-cib): 429 https://foudalens.com/en/fund/takamol-cib",
+  "Education Charity Fund (national-charity-education): 429 https://foudalens.com/en/fund/national-charity-education",
+  "صندوق ثاندر متعدد الإصدارات Thndr Equities الإصدار الأول للاستثمار في أسهم مؤشر EGX70 EWI (thndr-equities-egx70-ewi): 429 https://foudalens.com/en/fund/thndr-equities-egx70-ewi",
+  "CA Al Thiqa (al-thiqa-credit-agricole): 429 https://foudalens.com/en/fund/al-thiqa-credit-agricole",
+  "Egyptian Arab Land Bank Fund Al Masry (al-masry-arab-land): 429 https://foudalens.com/en/fund/al-masry-arab-land",
+  "Etmnan Fund - FAB Misr (etmnan-fab): 429 https://foudalens.com/en/fund/etmnan-fab",
+  "Banque Misr First Mutual Fund (Quarterly periodic income) (banque-misr-1): 429 https://foudalens.com/en/fund/banque-misr-1",
+  "Ezdehar sharia compliant balanced Fund - FAB (ezdehar-fab): 429 https://foudalens.com/en/fund/ezdehar-fab",
+  "Egyptian Sports Fund (egyptian-sports-fund): 429 https://foudalens.com/en/fund/egyptian-sports-fund",
+  "Egyptian Agricultural Bank Fund 1 Al Massy (al-massy-abe): 429 https://foudalens.com/en/fund/al-massy-abe",
+  "NBE Fund of Funds (nbe-7): 429 https://foudalens.com/en/fund/nbe-7",
+  "Sanadi Fund - Bank NXT Balanced fund (sanadi-nxt-balanced): 429 https://foudalens.com/en/fund/sanadi-nxt-balanced",
+  "Shefa Orman Charity Fund (shefa-orman-charity): 429 https://foudalens.com/en/fund/shefa-orman-charity",
+  "Konooz fund - Export Development Bank of Egypt (konooz-ebe): 429 https://foudalens.com/en/fund/konooz-ebe",
+  "National Bank of Egypt Fund 1 - Balanced Fund (nbe-1): 429 https://foudalens.com/en/fund/nbe-1",
+  "QNB Tawazon (tawazon-qnb): 429 https://foudalens.com/en/fund/tawazon-qnb",
+  "NBK Al-Mizan Balanced Fund (al-mizan-nbk): 429 https://foudalens.com/en/fund/al-mizan-nbk",
+  "Azimut Gold (azimut-az-gold): 429 https://foudalens.com/en/fund/azimut-az-gold",
+  "Beltone Fadda Silver Fund (beltone-fadda-silver): 429 https://foudalens.com/en/fund/beltone-fadda-silver",
+  "Al Ahly Dahab Fund (al-ahly-dahab): 429 https://foudalens.com/en/fund/al-ahly-dahab",
+  "Weladna Charitable Investment Fund (weladna-charitable): 429 https://foudalens.com/en/fund/weladna-charitable",
+  "EFG Hermes Gold Fund (efg-gold): 429 https://foudalens.com/en/fund/efg-gold",
+  "El Shakmagya Bokra Gold Fund (bokra-shakmagya-gold): 429 https://foudalens.com/en/fund/bokra-shakmagya-gold",
+  "Fadda Mubasher Fund (fadda-mubasher): 429 https://foudalens.com/en/fund/fadda-mubasher",
+  "Bullion Precious Metals Fund (bullion-precious-metals-fund): 429 https://foudalens.com/en/fund/bullion-precious-metals-fund",
+  "Beltone Sabayek Gold Fund (beltone-sabayek-gold): 429 https://foudalens.com/en/fund/beltone-sabayek-gold",
+  "CI Gold Masr (ciam-gold-masr): 429 https://foudalens.com/en/fund/ciam-gold-masr",
+  "Dahab Mubasher (dahab-mubasher): 429 https://foudalens.com/en/fund/dahab-mubasher",
+  "Thndr Gold (thndr-gold): 429 https://foudalens.com/en/fund/thndr-gold",
+  "Banque Misr Life Ins. & Capital Guaranteed (EL-OMR) (misr-capital-guaranteed-al-omr): 429 https://foudalens.com/en/fund/misr-capital-guaranteed-al-omr",
+  "Guard Fund - Arab African International Bank (guard-aaib): 429 https://foudalens.com/en/fund/guard-aaib",
+  "NBE Hayah (al-ahly-hayah): 429 https://foudalens.com/en/fund/al-ahly-hayah",
+  "CIB Hemaya (hemaya-cib): 429 https://foudalens.com/en/fund/hemaya-cib"
+ ]
 }
