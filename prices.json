@@ -1,1201 +1,1201 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "stocks": {
   "AALR": {
-   "price": 203,
-   "date": "2026-12-30"
+   "price": 204.03,
+   "date": "2026-12-31"
   },
   "ABUK": {
-   "price": 70.56,
-   "date": "2026-12-30"
+   "price": 70.95,
+   "date": "2026-12-31"
   },
   "ACAMD": {
-   "price": 1.72,
-   "date": "2026-12-30"
+   "price": 1.73,
+   "date": "2026-12-31"
   },
   "ACAP": {
-   "price": 6.55,
-   "date": "2026-12-30"
+   "price": 6.47,
+   "date": "2026-12-31"
   },
   "ACFR": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ACGC": {
-   "price": 13.46,
-   "date": "2026-12-30"
+   "price": 13.63,
+   "date": "2026-12-31"
   },
   "ACTF": {
-   "price": 1.97,
-   "date": "2026-12-30"
+   "price": 1.94,
+   "date": "2026-12-31"
   },
   "ADCI": {
-   "price": 221.43,
-   "date": "2026-12-30"
+   "price": 230.34,
+   "date": "2026-12-31"
   },
   "ADIB": {
-   "price": 45.7,
-   "date": "2026-12-30"
+   "price": 45.56,
+   "date": "2026-12-31"
   },
   "ADPC": {
    "price": 2.97,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ADRI": {
-   "price": 10.2,
-   "date": "2026-12-30"
+   "price": 10.15,
+   "date": "2026-12-31"
   },
   "AFDI": {
-   "price": 47.1,
-   "date": "2026-12-30"
+   "price": 47.31,
+   "date": "2026-12-31"
   },
   "AFMC": {
-   "price": 124.13,
-   "date": "2026-12-30"
+   "price": 122.4,
+   "date": "2026-12-31"
   },
   "AIDC": {
-   "price": 0.519,
-   "date": "2026-12-30"
+   "price": 0.51,
+   "date": "2026-12-31"
   },
   "AIFI": {
-   "price": 2.85,
-   "date": "2026-12-30"
+   "price": 3,
+   "date": "2026-12-31"
   },
   "AJWA": {
-   "price": 306.8,
-   "date": "2026-12-30"
+   "price": 305.07,
+   "date": "2026-12-31"
   },
   "ALCN": {
-   "price": 30.01,
-   "date": "2026-12-30"
+   "price": 29.95,
+   "date": "2026-12-31"
   },
   "ALEX": {
    "price": 19,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ALUM": {
-   "price": 19.01,
-   "date": "2026-12-30"
+   "price": 19,
+   "date": "2026-12-31"
   },
   "ALXD": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "AMER": {
-   "price": 3.9,
-   "date": "2026-12-30"
+   "price": 3.83,
+   "date": "2026-12-31"
   },
   "AMES": {
-   "price": 32.8,
-   "date": "2026-12-30"
+   "price": 32.65,
+   "date": "2026-12-31"
   },
   "AMIA": {
-   "price": 14.04,
-   "date": "2026-12-30"
+   "price": 14.45,
+   "date": "2026-12-31"
   },
   "AMII": {
-   "price": 8.12,
-   "date": "2026-12-30"
+   "price": 8.07,
+   "date": "2026-12-31"
   },
   "AMOC": {
-   "price": 11.25,
-   "date": "2026-12-30"
+   "price": 11.26,
+   "date": "2026-12-31"
   },
   "AMPI": {
-   "price": 2.84,
-   "date": "2026-12-30"
+   "price": 2.8,
+   "date": "2026-12-31"
   },
   "ANCC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "APPC": {
    "price": 1.28,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "APPF": {
    "price": 100,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "APSW": {
-   "price": 7.46,
-   "date": "2026-12-30"
+   "price": 7.43,
+   "date": "2026-12-31"
   },
   "ARAB": {
-   "price": 0.289,
-   "date": "2026-12-30"
+   "price": 0.276,
+   "date": "2026-12-31"
   },
   "ARCC": {
-   "price": 55.85,
-   "date": "2026-12-30"
+   "price": 55.45,
+   "date": "2026-12-31"
   },
   "AREH": {
-   "price": 1.2,
-   "date": "2026-12-30"
+   "price": 1.23,
+   "date": "2026-12-31"
   },
   "ASCM": {
-   "price": 48,
-   "date": "2026-12-30"
+   "price": 47.57,
+   "date": "2026-12-31"
   },
   "ASPI": {
-   "price": 0.317,
-   "date": "2026-12-30"
+   "price": 0.313,
+   "date": "2026-12-31"
   },
   "ATLC": {
-   "price": 4.98,
-   "date": "2026-12-30"
+   "price": 5,
+   "date": "2026-12-31"
   },
   "ATQA": {
-   "price": 9.27,
-   "date": "2026-12-30"
+   "price": 9.12,
+   "date": "2026-12-31"
   },
   "AXPH": {
-   "price": 1212.28,
-   "date": "2026-12-30"
+   "price": 1220,
+   "date": "2026-12-31"
   },
   "BIDI": {
    "price": 2.12,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "BIGP": {
-   "price": 0.203,
-   "date": "2026-12-30"
+   "price": 0.205,
+   "date": "2026-12-31"
   },
   "BINV": {
-   "price": 50.49,
-   "date": "2026-12-30"
+   "price": 50.98,
+   "date": "2026-12-31"
   },
   "BIOC": {
-   "price": 314.07,
-   "date": "2026-12-30"
+   "price": 316.02,
+   "date": "2026-12-31"
   },
   "BONY": {
-   "price": 4.12,
-   "date": "2026-12-30"
+   "price": 4.15,
+   "date": "2026-12-31"
   },
   "BQDC": {
    "price": 5.31,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "BTFH": {
-   "price": 2.05,
-   "date": "2026-12-30"
+   "price": 2.04,
+   "date": "2026-12-31"
   },
   "CAED": {
-   "price": 92,
-   "date": "2026-12-30"
+   "price": 91.09,
+   "date": "2026-12-31"
   },
   "CANA": {
-   "price": 30.28,
-   "date": "2026-12-30"
+   "price": 30.39,
+   "date": "2026-12-31"
   },
   "CCAP": {
-   "price": 5.7,
-   "date": "2026-12-30"
+   "price": 5.64,
+   "date": "2026-12-31"
   },
   "CCRS": {
-   "price": 2.26,
-   "date": "2026-12-30"
+   "price": 2.23,
+   "date": "2026-12-31"
   },
   "CEFM": {
-   "price": 115,
-   "date": "2026-12-30"
+   "price": 112,
+   "date": "2026-12-31"
   },
   "CERA": {
-   "price": 0.968,
-   "date": "2026-12-30"
+   "price": 0.945,
+   "date": "2026-12-31"
   },
   "CFGH": {
-   "price": 0.103,
-   "date": "2026-12-30"
+   "price": 0.102,
+   "date": "2026-12-31"
   },
   "CICH": {
-   "price": 10.78,
-   "date": "2026-12-30"
+   "price": 11,
+   "date": "2026-12-31"
   },
   "CID": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "CIEB": {
-   "price": 23.36,
-   "date": "2026-12-30"
+   "price": 23.45,
+   "date": "2026-12-31"
   },
   "CIRA": {
-   "price": 38.49,
-   "date": "2026-12-30"
+   "price": 38.8,
+   "date": "2026-12-31"
   },
   "CLHO": {
-   "price": 13.66,
-   "date": "2026-12-30"
+   "price": 13.8,
+   "date": "2026-12-31"
   },
   "CNFN": {
-   "price": 4.02,
-   "date": "2026-12-30"
+   "price": 4,
+   "date": "2026-12-31"
   },
   "COMI": {
-   "price": 127.21,
-   "date": "2026-12-30"
+   "price": 128.6,
+   "date": "2026-12-31"
   },
   "COPR": {
-   "price": 0.458,
-   "date": "2026-12-30"
+   "price": 0.448,
+   "date": "2026-12-31"
   },
   "COSG": {
-   "price": 1.83,
-   "date": "2026-12-30"
+   "price": 1.8,
+   "date": "2026-12-31"
   },
   "CPCI": {
-   "price": 464.62,
-   "date": "2026-12-30"
+   "price": 475,
+   "date": "2026-12-31"
   },
   "CPME": {
-   "price": 35.97,
-   "date": "2026-12-30"
+   "price": 35.99,
+   "date": "2026-12-31"
   },
   "CRST": {
-   "price": 0.812,
-   "date": "2026-12-30"
+   "price": 0.785,
+   "date": "2026-12-31"
   },
   "CSAG": {
-   "price": 34.6,
-   "date": "2026-12-30"
+   "price": 34.23,
+   "date": "2026-12-31"
   },
   "DAPH": {
-   "price": 78.7,
-   "date": "2026-12-30"
+   "price": 78.09,
+   "date": "2026-12-31"
   },
   "DCCC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "DCRC": {
    "price": 55,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "DEIN": {
    "price": 8.66,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "DGTZ": {
    "price": 1.7,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "DOMT": {
-   "price": 23.95,
-   "date": "2026-12-30"
+   "price": 23.53,
+   "date": "2026-12-31"
   },
   "DSCW": {
-   "price": 1.43,
-   "date": "2026-12-30"
+   "price": 1.44,
+   "date": "2026-12-31"
   },
   "DTPP": {
-   "price": 53.17,
-   "date": "2026-12-30"
+   "price": 53.53,
+   "date": "2026-12-31"
   },
   "EALR": {
-   "price": 278.85,
-   "date": "2026-12-30"
+   "price": 275.75,
+   "date": "2026-12-31"
   },
   "EASB": {
-   "price": 4.61,
-   "date": "2026-12-30"
+   "price": 4.53,
+   "date": "2026-12-31"
   },
   "EAST": {
-   "price": 32.36,
-   "date": "2026-12-30"
+   "price": 33,
+   "date": "2026-12-31"
   },
   "EBSC": {
-   "price": 1.62,
-   "date": "2026-12-30"
+   "price": 1.58,
+   "date": "2026-12-31"
   },
   "ECAP": {
-   "price": 26.12,
-   "date": "2026-12-30"
+   "price": 26.48,
+   "date": "2026-12-31"
   },
   "EDFM": {
-   "price": 356.99,
-   "date": "2026-12-30"
+   "price": 365,
+   "date": "2026-12-31"
   },
   "EEII": {
-   "price": 1.91,
-   "date": "2026-12-30"
+   "price": 1.9,
+   "date": "2026-12-31"
   },
   "EEP": {
    "price": 1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EFAC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EFIC": {
-   "price": 143.54,
-   "date": "2026-12-30"
+   "price": 142.82,
+   "date": "2026-12-31"
   },
   "EFID": {
-   "price": 22.85,
-   "date": "2026-12-30"
+   "price": 23.36,
+   "date": "2026-12-31"
   },
   "EFIH": {
-   "price": 25.11,
-   "date": "2026-12-30"
+   "price": 25.5,
+   "date": "2026-12-31"
   },
   "EGAL": {
-   "price": 279.05,
-   "date": "2026-12-30"
+   "price": 280.08,
+   "date": "2026-12-31"
   },
   "EGAS": {
-   "price": 45.57,
-   "date": "2026-12-30"
+   "price": 45.58,
+   "date": "2026-12-31"
   },
   "EGBE": {
-   "price": 0.497,
-   "date": "2026-12-30"
+   "price": 0.502,
+   "date": "2026-12-31"
   },
   "EGCH": {
-   "price": 9.59,
-   "date": "2026-12-30"
+   "price": 9.6,
+   "date": "2026-12-31"
   },
   "EGOTH": {
    "price": 100,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGREF": {
-   "price": 22.2,
-   "date": "2026-12-30"
+   "price": 21.98,
+   "date": "2026-12-31"
   },
   "EGS30AJ1C016-EGP": {
    "price": 13.99,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS3E071C013-EGP": {
    "price": 81.82,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS3I0S1C019": {
-   "price": 8.9,
-   "date": "2026-12-30"
+   "price": 8.82,
+   "date": "2026-12-31"
   },
   "EGS48271C018-EGP": {
    "price": 0.13,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS65101C015": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS65621C012": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS65861C014": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS659O1C015": {
    "price": 0.79,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGS72L31C011": {
    "price": 0.1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EGSA": {
-   "price": 8.94,
-   "date": "2026-12-30"
+   "price": 8.97,
+   "date": "2026-12-31"
   },
   "EGTS": {
-   "price": 12.83,
-   "date": "2026-12-30"
+   "price": 12.63,
+   "date": "2026-12-31"
   },
   "EGWA": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EHDR": {
-   "price": 2.09,
-   "date": "2026-12-30"
+   "price": 2.07,
+   "date": "2026-12-31"
   },
   "EITP": {
    "price": 9,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ELAB": {
    "price": 0.1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ELEC": {
-   "price": 1.04,
-   "date": "2026-12-30"
+   "price": 1,
+   "date": "2026-12-31"
   },
   "ELKA": {
-   "price": 1.41,
-   "date": "2026-12-30"
+   "price": 1.39,
+   "date": "2026-12-31"
   },
   "ELNA": {
    "price": 41.28,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ELSH": {
-   "price": 10.51,
-   "date": "2026-12-30"
+   "price": 10.42,
+   "date": "2026-12-31"
   },
   "ELWA": {
-   "price": 1.102,
-   "date": "2026-12-30"
+   "price": 1.156,
+   "date": "2026-12-31"
   },
   "EMFD": {
-   "price": 12,
-   "date": "2026-12-30"
+   "price": 11.85,
+   "date": "2026-12-31"
   },
   "ENGC": {
-   "price": 33.93,
-   "date": "2026-12-30"
+   "price": 33.9,
+   "date": "2026-12-31"
   },
   "ENPI": {
    "price": 0.125,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "EOSB": {
-   "price": 1.6,
-   "date": "2026-12-30"
+   "price": 1.62,
+   "date": "2026-12-31"
   },
   "EPCO": {
-   "price": 8.59,
-   "date": "2026-12-30"
+   "price": 8.45,
+   "date": "2026-12-31"
   },
   "EPPK": {
    "price": 9.78,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ETEL": {
-   "price": 147.99,
-   "date": "2026-12-30"
+   "price": 149.11,
+   "date": "2026-12-31"
   },
   "ETRS": {
-   "price": 11.41,
-   "date": "2026-12-30"
+   "price": 11.55,
+   "date": "2026-12-31"
   },
   "EXPA": {
-   "price": 13.34,
-   "date": "2026-12-30"
+   "price": 13.3,
+   "date": "2026-12-31"
   },
   "FAIT": {
-   "price": 49,
-   "date": "2026-12-30"
+   "price": 49.84,
+   "date": "2026-12-31"
   },
   "FAITA": {
-   "price": 1.03,
-   "date": "2026-12-30"
+   "price": 1.04,
+   "date": "2026-12-31"
   },
   "FERC": {
-   "price": 57,
-   "date": "2026-12-30"
+   "price": 56.75,
+   "date": "2026-12-31"
   },
   "FIRE": {
-   "price": 4.28,
-   "date": "2026-12-30"
+   "price": 4.25,
+   "date": "2026-12-31"
   },
   "FNAR": {
-   "price": 9.74,
-   "date": "2026-12-30"
+   "price": 10.3,
+   "date": "2026-12-31"
   },
   "FTNS": {
-   "price": 0.81,
-   "date": "2026-12-30"
+   "price": 0.84,
+   "date": "2026-12-31"
   },
   "FWRY": {
-   "price": 18.09,
-   "date": "2026-12-30"
+   "price": 17.95,
+   "date": "2026-12-31"
   },
   "GBCO": {
-   "price": 19.37,
-   "date": "2026-12-30"
+   "price": 19.2,
+   "date": "2026-12-31"
   },
   "GDWA": {
-   "price": 0.515,
-   "date": "2026-12-30"
+   "price": 0.516,
+   "date": "2026-12-31"
   },
   "GEOS": {
    "price": 1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "GGCC": {
-   "price": 0.497,
-   "date": "2026-12-30"
+   "price": 0.484,
+   "date": "2026-12-31"
   },
   "GGRN": {
-   "price": 0.93,
-   "date": "2026-12-30"
+   "price": 0.909,
+   "date": "2026-12-31"
   },
   "GIHD": {
-   "price": 51.24,
-   "date": "2026-12-30"
+   "price": 52.99,
+   "date": "2026-12-31"
   },
   "GMCI": {
-   "price": 1.46,
-   "date": "2026-12-30"
+   "price": 1.47,
+   "date": "2026-12-31"
   },
   "GOUR": {
-   "price": 12.63,
-   "date": "2026-12-30"
+   "price": 12.98,
+   "date": "2026-12-31"
   },
   "GPIM": {
-   "price": 1.63,
-   "date": "2026-12-30"
+   "price": 1.62,
+   "date": "2026-12-31"
   },
   "GPPL": {
-   "price": 1.35,
-   "date": "2026-12-30"
+   "price": 1.27,
+   "date": "2026-12-31"
   },
   "GRCA": {
-   "price": 31.17,
-   "date": "2026-12-30"
+   "price": 31.74,
+   "date": "2026-12-31"
   },
   "GROV": {
    "price": 1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "GSSC": {
-   "price": 238.48,
-   "date": "2026-12-30"
+   "price": 235.63,
+   "date": "2026-12-31"
   },
   "GTEX": {
-   "price": 0.04,
-   "date": "2026-12-30"
+   "price": 0.041,
+   "date": "2026-12-31"
   },
   "GTHE": {
    "price": 3.41,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "GTWL": {
-   "price": 39.38,
-   "date": "2026-12-30"
+   "price": 39.5,
+   "date": "2026-12-31"
   },
   "HALN": {
-   "price": 20.21,
-   "date": "2026-12-30"
+   "price": 20.26,
+   "date": "2026-12-31"
   },
   "HBCO": {
-   "price": 9.15,
-   "date": "2026-12-30"
+   "price": 9.75,
+   "date": "2026-12-31"
   },
   "HDBK": {
-   "price": 98.24,
-   "date": "2026-12-30"
+   "price": 101,
+   "date": "2026-12-31"
   },
   "HDST": {
    "price": 0.1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "HELI": {
-   "price": 6.33,
-   "date": "2026-12-30"
+   "price": 6.3,
+   "date": "2026-12-31"
   },
   "HRHO": {
-   "price": 24.9,
-   "date": "2026-12-30"
+   "price": 24.5,
+   "date": "2026-12-31"
   },
   "IBCT": {
-   "price": 10.29,
-   "date": "2026-12-30"
+   "price": 10.25,
+   "date": "2026-12-31"
   },
   "ICFC": {
-   "price": 30.13,
-   "date": "2026-12-30"
+   "price": 30.5,
+   "date": "2026-12-31"
   },
   "ICID": {
-   "price": 22.23,
-   "date": "2026-12-30"
+   "price": 22.85,
+   "date": "2026-12-31"
   },
   "ICLE": {
    "price": 15.76,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "IDRE": {
-   "price": 38.5,
-   "date": "2026-12-30"
+   "price": 38.32,
+   "date": "2026-12-31"
   },
   "IEEC": {
-   "price": 0.652,
-   "date": "2026-12-30"
+   "price": 0.641,
+   "date": "2026-12-31"
   },
   "IFAP": {
-   "price": 17.25,
-   "date": "2026-12-30"
+   "price": 16.78,
+   "date": "2026-12-31"
   },
   "INEG": {
-   "price": 0.322,
-   "date": "2026-12-30"
+   "price": 0.319,
+   "date": "2026-12-31"
   },
   "INFI": {
-   "price": 138.48,
-   "date": "2026-12-30"
+   "price": 150.8,
+   "date": "2026-12-31"
   },
   "IRAX": {
    "price": 1250,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "IRON": {
-   "price": 23.88,
-   "date": "2026-12-30"
+   "price": 23.65,
+   "date": "2026-12-31"
   },
   "ISMA": {
-   "price": 20.05,
-   "date": "2026-12-30"
+   "price": 20.15,
+   "date": "2026-12-31"
   },
   "ISMQ": {
-   "price": 6.57,
-   "date": "2026-12-30"
+   "price": 6.53,
+   "date": "2026-12-31"
   },
   "ISPH": {
-   "price": 9.64,
-   "date": "2026-12-30"
+   "price": 9.65,
+   "date": "2026-12-31"
   },
   "JUFO": {
-   "price": 21.2,
-   "date": "2026-12-30"
+   "price": 21.39,
+   "date": "2026-12-31"
   },
   "KABO": {
-   "price": 9.35,
-   "date": "2026-12-30"
+   "price": 9,
+   "date": "2026-12-31"
   },
   "KNGC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "KORA": {
-   "price": 1.71,
-   "date": "2026-12-30"
+   "price": 1.7,
+   "date": "2026-12-31"
   },
   "KRDI": {
-   "price": 0.333,
-   "date": "2026-12-30"
+   "price": 0.331,
+   "date": "2026-12-31"
   },
   "KWIN": {
-   "price": 64.05,
-   "date": "2026-12-30"
+   "price": 63.84,
+   "date": "2026-12-31"
   },
   "KZPC": {
-   "price": 9.53,
-   "date": "2026-12-30"
+   "price": 9.47,
+   "date": "2026-12-31"
   },
   "LCSW": {
-   "price": 28.97,
-   "date": "2026-12-30"
+   "price": 28.35,
+   "date": "2026-12-31"
   },
   "LKGP": {
    "price": 2.24,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "LUTS": {
-   "price": 0.549,
-   "date": "2026-12-30"
+   "price": 0.534,
+   "date": "2026-12-31"
   },
   "MAAL": {
-   "price": 5.76,
-   "date": "2026-12-30"
+   "price": 5.67,
+   "date": "2026-12-31"
   },
   "MASR": {
-   "price": 6.18,
-   "date": "2026-12-30"
+   "price": 6.12,
+   "date": "2026-12-31"
   },
   "MBEG": {
-   "price": 5.59,
-   "date": "2026-12-30"
+   "price": 5.54,
+   "date": "2026-12-31"
   },
   "MBSC": {
-   "price": 324.93,
-   "date": "2026-12-30"
+   "price": 323.26,
+   "date": "2026-12-31"
   },
   "MCQE": {
-   "price": 170.62,
-   "date": "2026-12-30"
+   "price": 170,
+   "date": "2026-12-31"
   },
   "MCRO": {
-   "price": 1.26,
-   "date": "2026-12-30"
+   "price": 1.23,
+   "date": "2026-12-31"
   },
   "MEGM": {
    "price": 12.54,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "MENA": {
-   "price": 6.52,
-   "date": "2026-12-30"
+   "price": 6.48,
+   "date": "2026-12-31"
   },
   "MEPA": {
-   "price": 1.33,
-   "date": "2026-12-30"
+   "price": 1.31,
+   "date": "2026-12-31"
   },
   "MFPC": {
-   "price": 35.94,
-   "date": "2026-12-30"
+   "price": 36.7,
+   "date": "2026-12-31"
   },
   "MFSC": {
-   "price": 33,
-   "date": "2026-12-30"
+   "price": 32.66,
+   "date": "2026-12-31"
   },
   "MHOT": {
-   "price": 16.37,
-   "date": "2026-12-30"
+   "price": 16.41,
+   "date": "2026-12-31"
   },
   "MICH": {
-   "price": 41.15,
-   "date": "2026-12-30"
+   "price": 41,
+   "date": "2026-12-31"
   },
   "MILS": {
-   "price": 127.61,
-   "date": "2026-12-30"
+   "price": 125.16,
+   "date": "2026-12-31"
   },
   "MIPH": {
-   "price": 760,
-   "date": "2026-12-30"
+   "price": 847.19,
+   "date": "2026-12-31"
   },
   "MISR": {
    "price": 5.51,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "MITR": {
    "price": 6,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "MLIC": {
-   "price": 11.43,
-   "date": "2026-12-30"
+   "price": 11.26,
+   "date": "2026-12-31"
   },
   "MMAT": {
-   "price": 6.3,
-   "date": "2026-12-30"
+   "price": 6.59,
+   "date": "2026-12-31"
   },
   "MMHC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "MOED": {
-   "price": 0.479,
-   "date": "2026-12-30"
+   "price": 0.473,
+   "date": "2026-12-31"
   },
   "MOIL": {
-   "price": 0.685,
-   "date": "2026-12-30"
+   "price": 0.688,
+   "date": "2026-12-31"
   },
   "MOIN": {
-   "price": 26.84,
-   "date": "2026-12-30"
+   "price": 26.51,
+   "date": "2026-12-31"
   },
   "MOSC": {
-   "price": 263.99,
-   "date": "2026-12-30"
+   "price": 279,
+   "date": "2026-12-31"
   },
   "MPCI": {
-   "price": 298.02,
-   "date": "2026-12-30"
+   "price": 295.1,
+   "date": "2026-12-31"
   },
   "MPCO": {
-   "price": 2.16,
-   "date": "2026-12-30"
+   "price": 2.3,
+   "date": "2026-12-31"
   },
   "MPRC": {
    "price": 31,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "MTIE": {
-   "price": 6.7,
-   "date": "2026-12-30"
+   "price": 6.65,
+   "date": "2026-12-31"
   },
   "NAHO": {
-   "price": 0.124,
-   "date": "2026-12-30"
+   "price": 0.125,
+   "date": "2026-12-31"
   },
   "NAMI": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NAPR": {
-   "price": 44,
-   "date": "2026-12-30"
+   "price": 45.15,
+   "date": "2026-12-31"
   },
   "NARE": {
-   "price": 12.7,
-   "date": "2026-12-30"
+   "price": 12.65,
+   "date": "2026-12-31"
   },
   "NBCC": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NBKE": {
    "price": 32.01,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NCCW": {
-   "price": 5.48,
-   "date": "2026-12-30"
+   "price": 5.45,
+   "date": "2026-12-31"
   },
   "NCGC": {
    "price": 50,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NDRL": {
    "price": 4.69,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NEDA": {
-   "price": 2.36,
-   "date": "2026-12-30"
+   "price": 2.33,
+   "date": "2026-12-31"
   },
   "NFCI": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "NHPS": {
-   "price": 57.48,
-   "date": "2026-12-30"
+   "price": 56.68,
+   "date": "2026-12-31"
   },
   "NINH": {
-   "price": 13.49,
-   "date": "2026-12-30"
+   "price": 13.63,
+   "date": "2026-12-31"
   },
   "NIPH": {
-   "price": 217.43,
-   "date": "2026-12-30"
+   "price": 221,
+   "date": "2026-12-31"
   },
   "NMIN": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "OBRI": {
-   "price": 22.2,
-   "date": "2026-12-30"
+   "price": 21.9,
+   "date": "2026-12-31"
   },
   "OCAP": {
    "price": 1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "OCDI": {
-   "price": 23.19,
-   "date": "2026-12-30"
+   "price": 23.14,
+   "date": "2026-12-31"
   },
   "OCPH": {
-   "price": 178.35,
-   "date": "2026-12-30"
+   "price": 179.79,
+   "date": "2026-12-31"
   },
   "ODIN": {
-   "price": 2.21,
-   "date": "2026-12-30"
+   "price": 2.18,
+   "date": "2026-12-31"
   },
   "OFH": {
-   "price": 0.732,
-   "date": "2026-12-30"
+   "price": 0.722,
+   "date": "2026-12-31"
   },
   "OIH": {
-   "price": 1.57,
-   "date": "2026-12-30"
+   "price": 1.51,
+   "date": "2026-12-31"
   },
   "OLFI": {
-   "price": 19.65,
-   "date": "2026-12-30"
+   "price": 20.47,
+   "date": "2026-12-31"
   },
   "ORAS": {
    "price": 730,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ORHD": {
-   "price": 10.32,
-   "date": "2026-12-30"
+   "price": 10.35,
+   "date": "2026-12-31"
   },
   "ORWE": {
-   "price": 23.34,
-   "date": "2026-12-30"
+   "price": 24.49,
+   "date": "2026-12-31"
   },
   "PACH": {
    "price": 85,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "PHAR": {
-   "price": 96.05,
-   "date": "2026-12-30"
+   "price": 94.8,
+   "date": "2026-12-31"
   },
   "PHDC": {
-   "price": 11.05,
-   "date": "2026-12-30"
+   "price": 11.01,
+   "date": "2026-12-31"
   },
   "PHGC": {
-   "price": 0.079,
-   "date": "2026-12-30"
+   "price": 0.08,
+   "date": "2026-12-31"
   },
   "PHTV": {
-   "price": 327.27,
-   "date": "2026-12-30"
+   "price": 324.01,
+   "date": "2026-12-31"
   },
   "PMSC": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "POCO": {
    "price": 5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "POUL": {
-   "price": 6.35,
-   "date": "2026-12-30"
+   "price": 6.4,
+   "date": "2026-12-31"
   },
   "PRCL": {
-   "price": 17.38,
-   "date": "2026-12-30"
+   "price": 17.33,
+   "date": "2026-12-31"
   },
   "PRDC": {
-   "price": 6.56,
-   "date": "2026-12-30"
+   "price": 6.36,
+   "date": "2026-12-31"
   },
   "PRMH": {
-   "price": 2.04,
-   "date": "2026-12-30"
+   "price": 2.07,
+   "date": "2026-12-31"
   },
   "QNBE": {
-   "price": 56.85,
-   "date": "2026-12-30"
+   "price": 57,
+   "date": "2026-12-31"
   },
   "RACC": {
-   "price": 8.23,
-   "date": "2026-12-30"
+   "price": 8.26,
+   "date": "2026-12-31"
   },
   "RAKT": {
-   "price": 21.99,
-   "date": "2026-12-30"
+   "price": 21.24,
+   "date": "2026-12-31"
   },
   "RAYA": {
-   "price": 6.24,
-   "date": "2026-12-30"
+   "price": 6.19,
+   "date": "2026-12-31"
   },
   "RKAZ": {
-   "price": 3.56,
-   "date": "2026-12-30"
+   "price": 3.51,
+   "date": "2026-12-31"
   },
   "RMDA": {
-   "price": 5.04,
-   "date": "2026-12-30"
+   "price": 5.05,
+   "date": "2026-12-31"
   },
   "RMTV": {
    "price": 100,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ROTO": {
-   "price": 30.94,
-   "date": "2026-12-30"
+   "price": 30.46,
+   "date": "2026-12-31"
   },
   "RREI": {
-   "price": 2.56,
-   "date": "2026-12-30"
+   "price": 2.51,
+   "date": "2026-12-31"
   },
   "RTVC": {
-   "price": 2.57,
-   "date": "2026-12-30"
+   "price": 2.5,
+   "date": "2026-12-31"
   },
   "RUBX": {
-   "price": 7.16,
-   "date": "2026-12-30"
+   "price": 7.14,
+   "date": "2026-12-31"
   },
   "SAIB": {
    "price": 3.03,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SAUD": {
-   "price": 22.88,
-   "date": "2026-12-30"
+   "price": 22.94,
+   "date": "2026-12-31"
   },
   "SCEM": {
-   "price": 80.5,
-   "date": "2026-12-30"
+   "price": 79.3,
+   "date": "2026-12-31"
   },
   "SCFM": {
-   "price": 184.9,
-   "date": "2026-12-30"
+   "price": 182.11,
+   "date": "2026-12-31"
   },
   "SCTS": {
-   "price": 469.01,
-   "date": "2026-12-30"
+   "price": 469.98,
+   "date": "2026-12-31"
   },
   "SDTI": {
-   "price": 86.34,
-   "date": "2026-12-30"
+   "price": 90,
+   "date": "2026-12-31"
   },
   "SEIG": {
-   "price": 204.9,
-   "date": "2026-12-30"
+   "price": 202.78,
+   "date": "2026-12-31"
   },
   "SIEG": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SINA": {
    "price": 15,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SIPC": {
-   "price": 4.33,
-   "date": "2026-12-30"
+   "price": 4.31,
+   "date": "2026-12-31"
   },
   "SKPC": {
-   "price": 14.18,
-   "date": "2026-12-30"
+   "price": 14.19,
+   "date": "2026-12-31"
   },
   "SMFR": {
-   "price": 207.03,
-   "date": "2026-12-30"
+   "price": 211,
+   "date": "2026-12-31"
   },
   "SMPP": {
    "price": 101,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SNFC": {
    "price": 12.87,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SNFI": {
    "price": 9.15,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SPHT": {
    "price": 1.42,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SPIN": {
-   "price": 15.46,
-   "date": "2026-12-30"
+   "price": 14.85,
+   "date": "2026-12-31"
   },
   "SPMD": {
-   "price": 0.32,
-   "date": "2026-12-30"
+   "price": 0.317,
+   "date": "2026-12-31"
   },
   "SPRK": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SUCE": {
    "price": 120,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "SUGR": {
-   "price": 58,
-   "date": "2026-12-30"
+   "price": 58.29,
+   "date": "2026-12-31"
   },
   "SVCE": {
-   "price": 8.79,
-   "date": "2026-12-30"
+   "price": 8.57,
+   "date": "2026-12-31"
   },
   "SWDY": {
-   "price": 110.93,
-   "date": "2026-12-30"
+   "price": 111.19,
+   "date": "2026-12-31"
   },
   "TALM": {
-   "price": 19.85,
-   "date": "2026-12-30"
+   "price": 19.76,
+   "date": "2026-12-31"
   },
   "TANM": {
-   "price": 6.1,
-   "date": "2026-12-30"
+   "price": 5.98,
+   "date": "2026-12-31"
   },
   "TAQA": {
-   "price": 13.75,
-   "date": "2026-12-30"
+   "price": 14.5,
+   "date": "2026-12-31"
   },
   "TMGH": {
-   "price": 86.4,
-   "date": "2026-12-30"
+   "price": 86.42,
+   "date": "2026-12-31"
   },
   "TORA": {
    "price": 53.1,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "TOUR": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "TRTO": {
-   "price": 0.059,
-   "date": "2026-12-30"
+   "price": 0.058,
+   "date": "2026-12-31"
   },
   "TWSA": {
-   "price": 8.84,
-   "date": "2026-12-30"
+   "price": 8.8,
+   "date": "2026-12-31"
   },
   "TYCN": {
-   "price": 12.14,
-   "date": "2026-12-30"
+   "price": 11.75,
+   "date": "2026-12-31"
   },
   "UBEE": {
-   "price": 14.34,
-   "date": "2026-12-30"
+   "price": 14.5,
+   "date": "2026-12-31"
   },
   "UEFM": {
-   "price": 410.54,
-   "date": "2026-12-30"
+   "price": 410.83,
+   "date": "2026-12-31"
   },
   "UEGC": {
-   "price": 1.43,
-   "date": "2026-12-30"
+   "price": 1.4,
+   "date": "2026-12-31"
   },
   "UNIP": {
-   "price": 0.311,
-   "date": "2026-12-30"
+   "price": 0.306,
+   "date": "2026-12-31"
   },
   "UNIT": {
-   "price": 16.62,
-   "date": "2026-12-30"
+   "price": 16.39,
+   "date": "2026-12-31"
   },
   "UPMS": {
-   "price": 9,
-   "date": "2026-12-30"
+   "price": 8.9,
+   "date": "2026-12-31"
   },
   "UTOP": {
-   "price": 80.52,
-   "date": "2026-12-30"
+   "price": 79.15,
+   "date": "2026-12-31"
   },
   "VALU": {
-   "price": 9.04,
-   "date": "2026-12-30"
+   "price": 9.6,
+   "date": "2026-12-31"
   },
   "VERT": {
    "price": 3.72,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "VLMR": {
-   "price": 0.622,
-   "date": "2026-12-30"
+   "price": 0.63,
+   "date": "2026-12-31"
   },
   "VLMRA": {
-   "price": 24.4,
-   "date": "2026-12-30"
+   "price": 25,
+   "date": "2026-12-31"
   },
   "WATP": {
    "price": 38.5,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "WCDF": {
-   "price": 491.9,
-   "date": "2026-12-30"
+   "price": 493,
+   "date": "2026-12-31"
   },
   "WKOL": {
-   "price": 161,
-   "date": "2026-12-30"
+   "price": 160.2,
+   "date": "2026-12-31"
   },
   "YAYT": {
    "price": 10,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   "ZEOT": {
-   "price": 12.91,
-   "date": "2026-12-30"
+   "price": 13.39,
+   "date": "2026-12-31"
   },
   "ZMID": {
-   "price": 6.26,
-   "date": "2026-12-30"
+   "price": 6.24,
+   "date": "2026-12-31"
   },
   "AIHC": {
-   "price": 0.791,
-   "date": "2026-12-30"
+   "price": 0.794,
+   "date": "2026-12-31"
   }
  },
  "funds": {
@@ -1593,193 +1593,5 @@
    "currency": "EGP"
   }
  },
- "errors": [
-  "Attijariwafa Bank Money Market Fund Raseedy El Youm (raseedy-el-youm): 429 https://foudalens.com/en/fund/raseedy-el-youm",
-  "Azimut Nasser Islamic Money Market Fund (azimut-nasser): 429 https://foudalens.com/en/fund/azimut-nasser",
-  "Azimut Wilzy Fund (azimut-wilzy): 429 https://foudalens.com/en/fund/azimut-wilzy",
-  "Banque Misr Day by Day Fund Daily Cumulative Return (banque-misr-day-by-day): 429 https://foudalens.com/en/fund/banque-misr-day-by-day",
-  "Banque Misr Mutual Fund in Euro (day by day Euro) (banque-misr-day-by-day-eur): 429 https://foudalens.com/en/fund/banque-misr-day-by-day-eur",
-  "Basata Money Market Fund (basata): 429 https://foudalens.com/en/fund/basata",
-  "Beltone Yawmy Shariah Fund (beltone-yawmy-shariah-fund): 429 https://foudalens.com/en/fund/beltone-yawmy-shariah-fund",
-  "Delta Life Assurance Fund (delta-life-assurance): 429 https://foudalens.com/en/fund/delta-life-assurance",
-  "EFG Hermes Money Market Fund (efg-money-market): 429 https://foudalens.com/en/fund/efg-money-market",
-  "El Naharda ADIB Egypt shariah compliant money market fund (el-naharda-adib): 429 https://foudalens.com/en/fund/el-naharda-adib",
-  "FAB Misr Al Awal Liquidity Fund (al-awal-fab): 429 https://foudalens.com/en/fund/al-awal-fab",
-  "Fawry Money Market Fund (Fawry Youmy) (fawry-youmy): 429 https://foudalens.com/en/fund/fawry-youmy",
-  "GIG Insurance Money Market Fund (gig-money-market): 429 https://foudalens.com/en/fund/gig-money-market",
-  "Iskan Money Market Fund (iskan): 429 https://foudalens.com/en/fund/iskan",
-  "Mazaya Money Market Fund - Bank ABC (mazaya-abc): 429 https://foudalens.com/en/fund/mazaya-abc",
-  "Mazid Money Market Fund - Emirates NBD (mazid-enbd): 429 https://foudalens.com/en/fund/mazid-enbd",
-  "Menthum Money Market Fund (menthum): 429 https://foudalens.com/en/fund/menthum",
-  "Misr Insurance Fund Hesn El Aman (hesn-el-aman): 429 https://foudalens.com/en/fund/hesn-el-aman",
-  "Misr Takaful Money Market Fund - Sharia Compliant (misr-takaful): 429 https://foudalens.com/en/fund/misr-takaful",
-  "Misr Daily Fund - CIAM (misr-ciam): 429 https://foudalens.com/en/fund/misr-ciam",
-  "PFI Cashi Money Market Fund (pfi-cashi): 429 https://foudalens.com/en/fund/pfi-cashi",
-  "Modkharaty Money Market Fund - FAB MISR (modkharaty-fab): 429 https://foudalens.com/en/fund/modkharaty-fab",
-  "Societe Arabe Internationale De Banque Money Market Fund Youmy (youmy-saib): 429 https://foudalens.com/en/fund/youmy-saib",
-  "Tharaa Money Market Fund (tharaa): 429 https://foudalens.com/en/fund/tharaa",
-  "Zayed Kol Youm Money Market Fund - ADCB (zayed-kol-youm-money-market-fund-adcb): 429 https://foudalens.com/en/fund/zayed-kol-youm-money-market-fund-adcb",
-  "Sarwaty Money Market Fund (sarwaty): 429 https://foudalens.com/en/fund/sarwaty",
-  "Odin 4 Money Market Fund (odin-4): 429 https://foudalens.com/en/fund/odin-4",
-  "Thndr Clouds Savings (thndr-savings-clouds): 429 https://foudalens.com/en/fund/thndr-savings-clouds",
-  "Acumen Iqtinas Equities Fixed Income Fund (acumen-iqtinas-equities-fixed-income-fund): 429 https://foudalens.com/en/fund/acumen-iqtinas-equities-fixed-income-fund",
-  "Suez Canal Bank Money Market Fund - Al Suez Al youmi (al-suez-al-youmi): 429 https://foudalens.com/en/fund/al-suez-al-youmi",
-  "Azimut 2029 USD (azimut-target-2029-usd): 429 https://foudalens.com/en/fund/azimut-target-2029-usd",
-  "Azimut 2030 USD (azimut-istihqaq-2030-usd): 429 https://foudalens.com/en/fund/azimut-istihqaq-2030-usd",
-  "Afaaq Fixed Income Fund (afaaq): 429 https://foudalens.com/en/fund/afaaq",
-  "Al Masry Fund - Egyptian Arab Land Bank (al-masry-fund-egyptian-arab-land-bank): 429 https://foudalens.com/en/fund/al-masry-fund-egyptian-arab-land-bank",
-  "Azimut 2027 USD (azimut-target-2027-usd): 429 https://foudalens.com/en/fund/azimut-target-2027-usd",
-  "Alex Bank Fixed (alexbank-fixed-income): 429 https://foudalens.com/en/fund/alexbank-fixed-income",
-  "Azimut 2033 USD (azimut-target-2033-usd): 429 https://foudalens.com/en/fund/azimut-target-2033-usd",
-  "Azimut Fixed Income Fund - Edkhar AZ (azimut-edkhar): 429 https://foudalens.com/en/fund/azimut-edkhar",
-  "Bareeq Fixed Income Fund (bareeq): 429 https://foudalens.com/en/fund/bareeq",
-  "Beltone B-Secure Fixed Income Fund (beltone-b-secure): 429 https://foudalens.com/en/fund/beltone-b-secure",
-  "Beltone B-Yawmy Fund (beltone-b-yawmy): 429 https://foudalens.com/en/fund/beltone-b-yawmy",
-  "Beltone Fixed Income USD Fund (beltone-usd): 429 https://foudalens.com/en/fund/beltone-usd",
-  "Beltone B-Cobonat Fund (beltone-b-cobonat): 429 https://foudalens.com/en/fund/beltone-b-cobonat",
-  "Bond$ Fixed Income Fund (USD) (bond-usd): 429 https://foudalens.com/en/fund/bond-usd",
-  "CI Misr Al Yomy USD (ciam-misr-al-yomy-usd): 429 https://foudalens.com/en/fund/ciam-misr-al-yomy-usd",
-  "Cash Mubasher (cash-mubasher): 429 https://foudalens.com/en/fund/cash-mubasher",
-  "CI Kol Shahr (ci-fixed-income): 429 https://foudalens.com/en/fund/ci-fixed-income",
-  "Gozoor Fixed Income Fund - AAIB (gozoor-aaib): 429 https://foudalens.com/en/fund/gozoor-aaib",
-  "EFG Hermes Fixed Income Fund (USD) (efg-usd): 429 https://foudalens.com/en/fund/efg-usd",
-  "El Thabet Fixed Income Fund - Banque du Caire (el-thabet-bdc): 429 https://foudalens.com/en/fund/el-thabet-bdc",
-  "Maksab OZ Euro Fund (maksab-oz-euro): 429 https://foudalens.com/en/fund/maksab-oz-euro",
-  "Maksab OZ USD - Fixed Income Fund (maksab-oz-usd): 429 https://foudalens.com/en/fund/maksab-oz-usd",
-  "Granite Fixed Income Fund EGP (granite-egp): 429 https://foudalens.com/en/fund/granite-egp",
-  "Granite USD Fixed Income Fund (granite-usd): 429 https://foudalens.com/en/fund/granite-usd",
-  "Istsmar w Aman Fixed Income Fund (istsmar-w-aman): 429 https://foudalens.com/en/fund/istsmar-w-aman",
-  "El Rabeh Fund - SAIB (el-rabeh-fund-saib): 429 https://foudalens.com/en/fund/el-rabeh-fund-saib",
-  "Menthum USD Fixed Income Fund (menthum-usd): 429 https://foudalens.com/en/fund/menthum-usd",
-  "NBE El Waed (nbe-9-el-waed): 429 https://foudalens.com/en/fund/nbe-9-el-waed",
-  "Mubasher Fixed Income Fund USD (mubasher-usd): 429 https://foudalens.com/en/fund/mubasher-usd",
-  "NI Capital 15/30 Fixed Income Fund (ni-15-30): 429 https://foudalens.com/en/fund/ni-15-30",
-  "Manasek Islamic Fund - Al Baraka Capital (manasek-albaraka): 429 https://foudalens.com/en/fund/manasek-albaraka",
-  "Target First Fixed Income Fund (target-first): 429 https://foudalens.com/en/fund/target-first",
-  "Maashy (azimut-maashy): 429 https://foudalens.com/en/fund/azimut-maashy",
-  "Societe Arabe International De Banque Mutual Fund 3 Al Rabeh (al-rabeh-saib): 429 https://foudalens.com/en/fund/al-rabeh-saib",
-  "Stream Fixed Income Fund - Cairo Capital (stream-cairo-capital): 429 https://foudalens.com/en/fund/stream-cairo-capital",
-  "ABK Egypt Equity Fund (abk-equity): 429 https://foudalens.com/en/fund/abk-equity",
-  "Thabat Fund CIB (thabat-cib): 429 https://foudalens.com/en/fund/thabat-cib",
-  "Target Second Fixed Income Fund USD (target-second-usd): 429 https://foudalens.com/en/fund/target-second-usd",
-  "Zaldi Sakr Fixed Income Fund (zaldi-sakr): 429 https://foudalens.com/en/fund/zaldi-sakr",
-  "Al Hayah NBK Islamic Fund (al-hayah-nbk): 429 https://foudalens.com/en/fund/al-hayah-nbk",
-  "Zaldi Fixed Income Fund Zaldi Sakr (zaldi-fixed-income-fund-zaldi-sakr): 429 https://foudalens.com/en/fund/zaldi-fixed-income-fund-zaldi-sakr",
-  "ABC Bank Equity Fund 1 (abc-equity): 429 https://foudalens.com/en/fund/abc-equity",
-  "Al Wefak Shariah Compliant Investment Fund (al-wefak): 429 https://foudalens.com/en/fund/al-wefak",
-  "Al Khabeer Fund - Export Development Bank of Egypt (al-khabeer-ebe): 429 https://foudalens.com/en/fund/al-khabeer-ebe",
-  "Al Ajial Fund - Suez Canal Bank (al-ajial-scb): 429 https://foudalens.com/en/fund/al-ajial-scb",
-  "Alpha Shariaa Compliant Equity Fund - KFH Bank (alpha-kfh): 429 https://foudalens.com/en/fund/alpha-kfh",
-  "Acumen Iqtinas Fund (acumen-iqtinas-fund): 429 https://foudalens.com/en/fund/acumen-iqtinas-fund",
-  "Al Tameer Fund - Housing and Development Bank (al-tameer-hdb): 429 https://foudalens.com/en/fund/al-tameer-hdb",
-  "Al Raeed Fund (Pioneers Fund 1) (al-raeed-pioneers): 429 https://foudalens.com/en/fund/al-raeed-pioneers",
-  "Aman Fund - Faisal & CIB shariah compliant Fund (aman-faisal-cib): 429 https://foudalens.com/en/fund/aman-faisal-cib",
-  "Banque Misr Second Fund (banque-misr-2): 429 https://foudalens.com/en/fund/banque-misr-2",
-  "Alex Bank 1 (alexbank-1): 429 https://foudalens.com/en/fund/alexbank-1",
-  "Azimut Equity Opportunities (azimut-az-fors): 429 https://foudalens.com/en/fund/azimut-az-fors",
-  "Azimut Low Vol (azimut-az-lv): 429 https://foudalens.com/en/fund/azimut-az-lv",
-  "Beltone B-Alpha (beltone-b-alpha): 429 https://foudalens.com/en/fund/beltone-b-alpha",
-  "Banque Misr Fourth Fund EL Hessn fund - Sharia Compliant (el-hessn-banque-misr): 429 https://foudalens.com/en/fund/el-hessn-banque-misr",
-  "Azimut Sharia Equity (azimut-az-opportunities-shariah): 429 https://foudalens.com/en/fund/azimut-az-opportunities-shariah",
-  "Beltone Consumer Sectorial Fund (beltone-consumer): 429 https://foudalens.com/en/fund/beltone-consumer",
-  "Beltone Real Estate (beltone-real-estate): 429 https://foudalens.com/en/fund/beltone-real-estate",
-  "BDC First Fund (Equity Fund) (bdc-1): 429 https://foudalens.com/en/fund/bdc-1",
-  "CA Fund 1 (credit-agricole-1): 429 https://foudalens.com/en/fund/credit-agricole-1",
-  "Banque Misr Third Mutual Fund (banque-misr-3): 429 https://foudalens.com/en/fund/banque-misr-3",
-  "Beltone Financial (beltone-financial): 429 https://foudalens.com/en/fund/beltone-financial",
-  "Beltone Torohat Fund (beltone-torohat-fund): 429 https://foudalens.com/en/fund/beltone-torohat-fund",
-  "CA Fund 2 (credit-agricole-2): 429 https://foudalens.com/en/fund/credit-agricole-2",
-  "CI 20HD Fund (ci-20hd): 429 https://foudalens.com/en/fund/ci-20hd",
-  "Beltone Industrial (beltone-industrial): 429 https://foudalens.com/en/fund/beltone-industrial",
-  "CI Green ESG (ciam-misr-green-esg): 429 https://foudalens.com/en/fund/ciam-misr-green-esg",
-  "CI IPO Fund (ci-ipo): 429 https://foudalens.com/en/fund/ci-ipo",
-  "Cairo Capital Momentum Cumulative Fund (cairo-capital-momentum): 429 https://foudalens.com/en/fund/cairo-capital-momentum",
-  "CI Consumer (ci-consumer): 429 https://foudalens.com/en/fund/ci-consumer",
-  "CI Export (ci-exporters): 429 https://foudalens.com/en/fund/ci-exporters",
-  "CI Finance & Payments (ci-fintech): 429 https://foudalens.com/en/fund/ci-fintech",
-  "Cairo Capital Equity Fund Issuance 1 EGX30 Capped (cairo-capital-equity-fund-issuance-1-egx30-capped): 429 https://foudalens.com/en/fund/cairo-capital-equity-fund-issuance-1-egx30-capped",
-  "CI Telecom & IT Sectoral Fund (ci-telecom-it): 429 https://foudalens.com/en/fund/ci-telecom-it",
-  "CI Misr Equity (misr-equity): 429 https://foudalens.com/en/fund/misr-equity",
-  "CI Real Estate Sectoral Fund (CRE) (ci-real-estate): 429 https://foudalens.com/en/fund/ci-real-estate",
-  "CI The Quant Fund (ci-quant): 429 https://foudalens.com/en/fund/ci-quant",
-  "EFG Hermes Equity Fund - Issuance 1 (efg-equity): 429 https://foudalens.com/en/fund/efg-equity",
-  "EFG Hermes Equity IPO Fund (efg-hermes-equity-ipo-fund): 429 https://foudalens.com/en/fund/efg-hermes-equity-ipo-fund",
-  "EFG Hermes Islamic Equity Fund (efg-islamic-equity): 429 https://foudalens.com/en/fund/efg-islamic-equity",
-  "Egyptian Gulf Bank Mutual Fund (egb-mutual): 429 https://foudalens.com/en/fund/egb-mutual",
-  "Helal Fund - Bank NXT (Sharia Compliant) (helal-nxt): 429 https://foudalens.com/en/fund/helal-nxt",
-  "Gosour Equity Fund (gosour-equity): 429 https://foudalens.com/en/fund/gosour-equity",
-  "Kenz EGX33 Shariah Fund (kenz-egx33): 429 https://foudalens.com/en/fund/kenz-egx33",
-  "MID BANK First Mutual Fund (midbank-first): 429 https://foudalens.com/en/fund/midbank-first",
-  "GIG Insurance Egypt Equity Fund (gig-insurance-equity): 429 https://foudalens.com/en/fund/gig-insurance-equity",
-  "Faisal Islamic Bank of Egypt Fund (faisal-islamic-2): 429 https://foudalens.com/en/fund/faisal-islamic-2",
-  "Misr Al Mostakbal Fund (misr-al-mostakbal): 429 https://foudalens.com/en/fund/misr-al-mostakbal",
-  "Istithmar Fund - Commercial International Bank (CIB) (istithmar-cib): 429 https://foudalens.com/en/fund/istithmar-cib",
-  "Mubasher Equity (mubasher-equity): 429 https://foudalens.com/en/fund/mubasher-equity",
-  "Kenz EGX70 EWI Fund (kenz-egx70-ewi): 429 https://foudalens.com/en/fund/kenz-egx70-ewi",
-  "Kenz Foras Equity Fund (kenz-foras-equity): 429 https://foudalens.com/en/fund/kenz-foras-equity",
-  "Kenz EGX35 LV Fund (kenz-egx35-lv): 429 https://foudalens.com/en/fund/kenz-egx35-lv",
-  "NBE Bashayer (bashayer): 429 https://foudalens.com/en/fund/bashayer",
-  "Naeem Misr Sharia Equity Fund (naeem-misr-equity): 429 https://foudalens.com/en/fund/naeem-misr-equity",
-  "Odin Equity Fund Trend (odin-equity-trend): 429 https://foudalens.com/en/fund/odin-equity-trend",
-  "Namaa Equity Fund - NBK EGYPT (namaa-nbk): 429 https://foudalens.com/en/fund/namaa-nbk",
-  "National Bank of Egypt Fund 3 - Equity (nbe-3): 429 https://foudalens.com/en/fund/nbe-3",
-  "NBE Fund 5 (nbe-5): 429 https://foudalens.com/en/fund/nbe-5",
-  "NBE Second Mutual Fund 2 (nbe-2): 429 https://foudalens.com/en/fund/nbe-2",
-  "NI Sahmy 70 (sahmy-70-ni): 429 https://foudalens.com/en/fund/sahmy-70-ni",
-  "Ruya Equity Fund - Sigma Capital (ruya-sigma): 429 https://foudalens.com/en/fund/ruya-sigma",
-  "Sahmy Fund - NI Capital (sahmy-ni): 429 https://foudalens.com/en/fund/sahmy-ni",
-  "Pharos Fund 1 (pharos-1): 429 https://foudalens.com/en/fund/pharos-1",
-  "Sanabel Islamic Fund - ADIB Egypt & SAIB (sanabel): 429 https://foudalens.com/en/fund/sanabel",
-  "Prime Holding 1st Equity Fund (Prime Nmw) (prime-1st-equity): 429 https://foudalens.com/en/fund/prime-1st-equity",
-  "Tadawol QNB Equity Fund (tadawol-qnb): 429 https://foudalens.com/en/fund/tadawol-qnb",
-  "Waffrah Plus Fund - Aspire Capital (waffrah-plus-aspire): 429 https://foudalens.com/en/fund/waffrah-plus-aspire",
-  "Beltone B-70 Fund (B70) (beltone-b70): 429 https://foudalens.com/en/fund/beltone-b70",
-  "SAIB Bank Fund 2 (saib-2): 429 https://foudalens.com/en/fund/saib-2",
-  "Shield Equity Fund - Arab African International Bank (shield-equity-aaib): 429 https://foudalens.com/en/fund/shield-equity-aaib",
-  "Beltone Wafra Sharia (beltone-wafra-egx33): 429 https://foudalens.com/en/fund/beltone-wafra-egx33",
-  "CI Sharia Index (ciam-islamic-egx33): 429 https://foudalens.com/en/fund/ciam-islamic-egx33",
-  "Beltone EGX100 (beltone-meya-meya): 429 https://foudalens.com/en/fund/beltone-meya-meya",
-  "Beltone B35 Fund - EGX35 LV (beltone-b35): 429 https://foudalens.com/en/fund/beltone-b35",
-  "Zaldi El Masry Fund (zaldi-el-masry): 429 https://foudalens.com/en/fund/zaldi-el-masry",
-  "Thndr T70 Fund (thndr-t70): 429 https://foudalens.com/en/fund/thndr-t70",
-  "Suez Canal Bank Fund 1 (scb-1): 429 https://foudalens.com/en/fund/scb-1",
-  "Akary - Halan AZ Real Estate Fund (akary-halan-az-real-estate-fund): 429 https://foudalens.com/en/fund/akary-halan-az-real-estate-fund",
-  "Al Baraka Bank Egypt fund Al Baraka Certificate (albaraka-certificate): 429 https://foudalens.com/en/fund/albaraka-certificate",
-  "Al Baraka Bank shariah compliant balanced Fund - Al Motawzeen (al-motawazen-albaraka): 429 https://foudalens.com/en/fund/al-motawazen-albaraka",
-  "Ataa Charitable Investment Fund (ataa-charitable): 429 https://foudalens.com/en/fund/ataa-charitable",
-  "Menthum Grow Fund (menthum-grow): 429 https://foudalens.com/en/fund/menthum-grow",
-  "CIB Takamol (takamol-cib): 429 https://foudalens.com/en/fund/takamol-cib",
-  "Education Charity Fund (national-charity-education): 429 https://foudalens.com/en/fund/national-charity-education",
-  "صندوق ثاندر متعدد الإصدارات Thndr Equities الإصدار الأول للاستثمار في أسهم مؤشر EGX70 EWI (thndr-equities-egx70-ewi): 429 https://foudalens.com/en/fund/thndr-equities-egx70-ewi",
-  "CA Al Thiqa (al-thiqa-credit-agricole): 429 https://foudalens.com/en/fund/al-thiqa-credit-agricole",
-  "Egyptian Arab Land Bank Fund Al Masry (al-masry-arab-land): 429 https://foudalens.com/en/fund/al-masry-arab-land",
-  "Etmnan Fund - FAB Misr (etmnan-fab): 429 https://foudalens.com/en/fund/etmnan-fab",
-  "Banque Misr First Mutual Fund (Quarterly periodic income) (banque-misr-1): 429 https://foudalens.com/en/fund/banque-misr-1",
-  "Ezdehar sharia compliant balanced Fund - FAB (ezdehar-fab): 429 https://foudalens.com/en/fund/ezdehar-fab",
-  "Egyptian Sports Fund (egyptian-sports-fund): 429 https://foudalens.com/en/fund/egyptian-sports-fund",
-  "Egyptian Agricultural Bank Fund 1 Al Massy (al-massy-abe): 429 https://foudalens.com/en/fund/al-massy-abe",
-  "NBE Fund of Funds (nbe-7): 429 https://foudalens.com/en/fund/nbe-7",
-  "Sanadi Fund - Bank NXT Balanced fund (sanadi-nxt-balanced): 429 https://foudalens.com/en/fund/sanadi-nxt-balanced",
-  "Shefa Orman Charity Fund (shefa-orman-charity): 429 https://foudalens.com/en/fund/shefa-orman-charity",
-  "Konooz fund - Export Development Bank of Egypt (konooz-ebe): 429 https://foudalens.com/en/fund/konooz-ebe",
-  "National Bank of Egypt Fund 1 - Balanced Fund (nbe-1): 429 https://foudalens.com/en/fund/nbe-1",
-  "QNB Tawazon (tawazon-qnb): 429 https://foudalens.com/en/fund/tawazon-qnb",
-  "NBK Al-Mizan Balanced Fund (al-mizan-nbk): 429 https://foudalens.com/en/fund/al-mizan-nbk",
-  "Azimut Gold (azimut-az-gold): 429 https://foudalens.com/en/fund/azimut-az-gold",
-  "Beltone Fadda Silver Fund (beltone-fadda-silver): 429 https://foudalens.com/en/fund/beltone-fadda-silver",
-  "Al Ahly Dahab Fund (al-ahly-dahab): 429 https://foudalens.com/en/fund/al-ahly-dahab",
-  "Weladna Charitable Investment Fund (weladna-charitable): 429 https://foudalens.com/en/fund/weladna-charitable",
-  "EFG Hermes Gold Fund (efg-gold): 429 https://foudalens.com/en/fund/efg-gold",
-  "El Shakmagya Bokra Gold Fund (bokra-shakmagya-gold): 429 https://foudalens.com/en/fund/bokra-shakmagya-gold",
-  "Fadda Mubasher Fund (fadda-mubasher): 429 https://foudalens.com/en/fund/fadda-mubasher",
-  "Bullion Precious Metals Fund (bullion-precious-metals-fund): 429 https://foudalens.com/en/fund/bullion-precious-metals-fund",
-  "Beltone Sabayek Gold Fund (beltone-sabayek-gold): 429 https://foudalens.com/en/fund/beltone-sabayek-gold",
-  "CI Gold Masr (ciam-gold-masr): 429 https://foudalens.com/en/fund/ciam-gold-masr",
-  "Dahab Mubasher (dahab-mubasher): 429 https://foudalens.com/en/fund/dahab-mubasher",
-  "Thndr Gold (thndr-gold): 429 https://foudalens.com/en/fund/thndr-gold",
-  "Banque Misr Life Ins. & Capital Guaranteed (EL-OMR) (misr-capital-guaranteed-al-omr): 429 https://foudalens.com/en/fund/misr-capital-guaranteed-al-omr",
-  "Guard Fund - Arab African International Bank (guard-aaib): 429 https://foudalens.com/en/fund/guard-aaib",
-  "NBE Hayah (al-ahly-hayah): 429 https://foudalens.com/en/fund/al-ahly-hayah",
-  "CIB Hemaya (hemaya-cib): 429 https://foudalens.com/en/fund/hemaya-cib"
- ]
+ "errors": []
 }
